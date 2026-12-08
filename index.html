@@ -1,0 +1,1118 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seven Sept — Catalogue vidéo (maquette)</title>
+<meta name="description" content="Seven Sept, distributeur vidéo : nouveautés, prochaines sorties DVD, Blu-ray et 4K UHD, catalogue et espace professionnel.">
+<link rel="icon" href="img/favicon.png">
+<style>
+:root{
+  --jaune:#f0cd27; --jaune-fonce:#d9b81a; --noir:#000; --nuit:#12151a; --nuit-2:#1b1f26; --nuit-3:#262b34;
+  --blanc:#fff; --gris-1:#f4f4f2; --gris-2:#e5e5e5; --gris-txt:#6b6f76; --txt:#16181c;
+  --rayon:10px; --ombre:0 10px 30px rgba(0,0,0,.12); --max:2400px;
+  --police:"Helvetica Neue","HelveticaNeueLTStd-Bd",Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--police);color:var(--txt);background:var(--blanc);line-height:1.5;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,select{font:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 clamp(20px,3vw,56px)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.upper{text-transform:uppercase;letter-spacing:.08em}
+
+/* ---------- Bandeau pro ---------- */
+.probar{background:var(--jaune);color:#000;font-size:13px;font-weight:700}
+.probar .wrap{display:flex;justify-content:space-between;align-items:center;height:36px;gap:16px}
+.probar a{display:inline-flex;align-items:center;gap:6px}
+.probar a:hover{text-decoration:underline}
+.probar .court{display:none}
+@media (max-width:820px){.probar .court{display:inline}}
+.probar .contact{display:flex;gap:20px}
+
+/* ---------- En-tête ---------- */
+header.top{position:sticky;top:0;z-index:50;background:rgba(0,0,0,.96);backdrop-filter:blur(8px);color:#fff;border-bottom:1px solid #1d1d1d}
+header.top .wrap{display:flex;align-items:center;gap:28px;height:76px}
+.logo img{height:52px;width:auto}
+nav.main{display:flex;gap:4px;flex:1}
+nav.main a{white-space:nowrap;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:10px 12px;border-radius:6px;color:#e9e9e9;transition:.15s}
+nav.main a:hover{color:var(--jaune)}
+nav.main a.on{color:var(--jaune)}
+.search{position:relative;width:260px}
+.search input{width:100%;height:40px;border-radius:20px;border:1px solid #333;background:#111;color:#fff;padding:0 16px 0 40px;font-size:14px;outline:none;transition:.15s}
+.search input:focus{border-color:var(--jaune);background:#0b0b0b}
+.search svg{position:absolute;left:14px;top:12px;width:16px;height:16px;stroke:#888}
+.search .sugg{position:absolute;top:46px;left:0;right:0;background:#fff;color:var(--txt);border-radius:var(--rayon);box-shadow:var(--ombre);overflow:hidden;display:none;max-height:420px;overflow-y:auto}
+.search .sugg a{display:flex;gap:12px;align-items:center;padding:8px 12px;border-bottom:1px solid var(--gris-2);font-size:13px}
+.search .sugg a:hover{background:var(--gris-1)}
+.search .sugg img{width:34px;height:44px;object-fit:cover;border-radius:3px}
+.search .sugg small{display:block;color:var(--gris-txt)}
+.search .sugg mark,.rech-pers mark{background:rgba(240,205,39,.45);color:inherit;border-radius:2px;padding:0 1px}
+.search .sugg .sugg-tout{justify-content:center;font-weight:700;background:#000;color:var(--jaune);border:0}
+.search .sugg .sugg-tout:hover{background:#111}
+.ico-pers{width:34px;height:34px;border-radius:50%;background:#000;color:var(--jaune);display:grid;place-items:center;font-size:12px;font-weight:800;flex:none}
+.rech-mob{display:none}
+/* Page de recherche */
+.rech-grand{display:flex;align-items:center;gap:10px;background:#fff;border-radius:34px;padding:6px 6px 6px 22px;margin-top:22px;max-width:820px;box-shadow:0 20px 50px rgba(0,0,0,.4)}
+.rech-grand svg{width:22px;height:22px;stroke:#6b6f76;fill:none;stroke-width:2;flex:none}
+.rech-grand input{flex:1;border:0;outline:0;font-size:18px;height:48px;min-width:0;background:none;color:var(--txt)}
+.rech-grand .btn{height:48px;flex:none}
+.rech-idees{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;align-items:center;font-size:13px;color:#8d929a}
+.rech-idees a{border:1px solid #333;border-radius:16px;padding:5px 12px;color:#fff}
+.rech-idees a:hover{border-color:var(--jaune);color:var(--jaune)}
+.rech-pers{margin-bottom:28px}
+.rech-pers h3{font-size:13px;text-transform:uppercase;letter-spacing:.1em;color:var(--gris-txt);margin-bottom:12px}
+.rech-pers>div{display:flex;flex-wrap:wrap;gap:10px}
+.rech-pers a{display:grid;border:1px solid var(--gris-2);border-radius:var(--rayon);padding:10px 16px;background:#fff;transition:.15s}
+.rech-pers a:hover{border-color:#000;box-shadow:var(--ombre)}
+.rech-pers b{font-size:14px;text-transform:uppercase}
+.rech-pers small{font-size:12px;color:var(--gris-txt)}
+.actions{display:flex;align-items:center;gap:8px}
+.btn-ico{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 14px;border-radius:20px;font-size:13px;font-weight:700;color:#fff;border:1px solid #333;background:none;cursor:pointer;white-space:nowrap}
+.btn-ico:hover{border-color:var(--jaune);color:var(--jaune)}
+.btn-ico svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2}
+.cart-count{background:var(--jaune);color:#000;border-radius:10px;font-size:11px;min-width:20px;height:20px;display:inline-grid;place-items:center;padding:0 6px}
+.burger{display:none}
+
+/* ---------- Boutons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:46px;padding:0 22px;border-radius:23px;font-weight:700;font-size:14px;letter-spacing:.04em;text-transform:uppercase;cursor:pointer;border:2px solid transparent;transition:.15s}
+.btn-j{background:var(--jaune);color:#000}
+.btn-j:hover{background:var(--jaune-fonce)}
+.btn-o{border-color:rgba(255,255,255,.5);color:#fff;background:transparent}
+.btn-o:hover{border-color:#fff}
+.btn-n{background:#000;color:#fff}
+.btn-n:hover{background:#222}
+.btn svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;background:#000;color:#fff;overflow:hidden}
+.hero .bg{position:absolute;inset:-40px;background-size:cover;background-position:center;filter:blur(40px) brightness(.35) saturate(1.2);transform:scale(1.1);transition:background-image .6s}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.9) 0%,rgba(0,0,0,.55) 55%,rgba(0,0,0,.2) 100%)}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1fr 240px;gap:56px;align-items:center;min-height:440px;padding-top:48px;padding-bottom:56px}
+.kicker{display:inline-flex;gap:10px;align-items:center;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--jaune)}
+.kicker::before{content:"";width:28px;height:2px;background:var(--jaune)}
+.hero h1{font-size:clamp(34px,5vw,64px);line-height:1.02;font-weight:800;letter-spacing:-.01em;margin:16px 0 14px;text-transform:uppercase}
+.hero .meta{display:flex;flex-wrap:wrap;gap:8px 18px;color:#cfcfcf;font-size:15px;margin-bottom:18px}
+.hero .meta b{color:#fff}
+.hero p.syn{max-width:820px;color:#d6d6d6;font-size:16px;margin-bottom:22px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.chip{font-size:12px;font-weight:700;letter-spacing:.05em;padding:6px 12px;border-radius:14px;border:1px solid rgba(255,255,255,.3);color:#fff;text-transform:uppercase}
+.chip.j{background:var(--jaune);border-color:var(--jaune);color:#000}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.hero .jaq{position:relative}
+.hero .jaq img{width:100%;aspect-ratio:7/9;object-fit:cover;object-position:center;border-radius:6px;box-shadow:0 30px 60px rgba(0,0,0,.6)}
+.hero .dots{position:absolute;z-index:3;bottom:22px;left:50%;transform:translateX(-50%);display:flex;gap:8px}
+.hero .dots button{width:28px;height:4px;border-radius:2px;border:0;background:rgba(255,255,255,.3);cursor:pointer}
+.hero .dots button.on{background:rgba(255,255,255,.3);position:relative;overflow:hidden}
+.hero .dots button.on::after{content:"";position:absolute;inset:0;background:var(--jaune);transform-origin:left;animation:avance 7s linear forwards}
+@keyframes avance{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(0,0,0,.75) 0%,rgba(0,0,0,.25) 55%,rgba(0,0,0,.55) 100%),linear-gradient(0deg,rgba(0,0,0,.6),transparent 35%);pointer-events:none}
+.hero .wrap>div:first-child{animation:entre .7s cubic-bezier(.2,.7,.2,1)}
+.hero .jaq{animation:entre-j .8s cubic-bezier(.2,.7,.2,1)}
+@keyframes entre{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@keyframes entre-j{from{opacity:0;transform:translateY(20px) scale(.97)}to{opacity:1;transform:none}}
+.hero-suite{display:none}
+.barre-cmd{display:none}
+/* Espace pro */
+#lien-compte.connecte{border-color:var(--jaune);color:var(--jaune)}
+.ep-tete{padding-bottom:0}
+.ep-haut{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
+.ep-haut .kicker{color:var(--jaune)}
+.ep-onglets{display:flex;gap:6px;margin-top:30px;overflow-x:auto;scrollbar-width:none}
+.ep-onglets a{padding:14px 20px;font-weight:700;font-size:14px;text-transform:uppercase;letter-spacing:.05em;color:#a8acb3;border-bottom:3px solid transparent;white-space:nowrap}
+.ep-onglets a:hover{color:#fff}
+.ep-onglets a.on{color:#fff;border-color:var(--jaune)}
+.ep-barre{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;background:#fff;border:1px solid var(--gris-2);border-radius:var(--rayon);padding:16px 20px;margin-bottom:26px}
+.ep-barre div{display:flex;gap:10px}
+.ep-barre .btn{height:40px;font-size:12px}
+.ep-intro{color:var(--gris-txt);margin-bottom:20px}
+.lu-mois{margin-bottom:30px}
+.lu-mois h3{display:flex;align-items:baseline;gap:10px;font-size:15px;text-transform:uppercase;letter-spacing:.05em;margin-bottom:12px}
+.lu-mois h3 b{font-size:26px}
+.lu-mois h3 span{margin-left:auto;font-size:12px;color:var(--gris-txt);letter-spacing:0;text-transform:none}
+.lu-tab{background:#fff;border:1px solid var(--gris-2);border-radius:var(--rayon);overflow:hidden}
+.lu-ent,.lu-ligne{display:grid;grid-template-columns:52px minmax(0,2.4fr) 1.1fr 1.4fr .9fr 44px;gap:16px;align-items:center;padding:10px 18px}
+.lu-ent{background:#000;color:#a8acb3;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding-top:12px;padding-bottom:12px}
+.lu-ligne{border-top:1px solid var(--gris-2);transition:background .15s}
+.lu-ligne:hover{background:#fbfaf3}
+.lu-ligne img{width:44px;height:57px;object-fit:cover;border-radius:4px}
+.lu-t b{display:block;font-size:14px;text-transform:uppercase}
+.lu-t:hover b{text-decoration:underline}
+.lu-t small{color:var(--gris-txt);font-size:12px}
+.lu-d{font-size:13px;font-weight:700}
+.lu-s{display:flex;flex-wrap:wrap;gap:4px}
+.lu-s i{font-style:normal;font-size:11px;font-weight:700;border:1px solid var(--gris-2);border-radius:12px;padding:2px 8px}
+.lu-p{font-weight:800;font-size:15px;white-space:nowrap}
+.lu-p small{font-size:11px;color:var(--gris-txt)}
+.lu-ba{width:36px;height:36px;border-radius:50%;border:0;background:var(--jaune);cursor:pointer;font-size:12px}
+.lu-ba:hover{transform:scale(1.1)}
+.cmd .lu-ent,.cmd .lu-ligne{grid-template-columns:1.2fr 1fr 1fr 1fr 1fr}
+.cmd i{font-style:normal;font-size:12px;font-weight:700;padding:3px 10px;border-radius:12px;background:#fff4c2}
+.cmd i.ok{background:#e3f4e1;color:#24692c}
+.books{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:22px}
+.book{background:#fff;border:1px solid var(--gris-2);border-radius:var(--rayon);overflow:hidden;transition:.2s}
+.book:hover{box-shadow:var(--ombre);transform:translateY(-3px)}
+.book-couv{position:relative;display:grid;grid-template-columns:1fr 1fr;aspect-ratio:4/3;background:#000;overflow:hidden}
+.book-couv img{width:100%;height:100%;object-fit:cover;filter:brightness(.55)}
+.book-couv span{position:absolute;inset:auto 0 0 0;padding:18px;color:var(--jaune);font-size:12px;font-weight:800;letter-spacing:.2em;background:linear-gradient(transparent,rgba(0,0,0,.9))}
+.book-couv span b{color:#fff;font-size:22px;letter-spacing:.02em;text-transform:uppercase}
+.book-pied{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:16px}
+.book-pied b{display:block;font-size:14px}
+.book-pied small{color:var(--gris-txt);font-size:12px}
+.book-pied .btn{height:38px;font-size:11px;padding:0 14px}
+.vis-grille{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.vis-carte{display:flex;gap:14px;background:#fff;border:1px solid var(--gris-2);border-radius:var(--rayon);padding:12px;align-items:center}
+.vis-carte img{width:64px;height:82px;object-fit:cover;border-radius:4px;flex:none}
+.vis-carte b{display:block;font-size:13px;text-transform:uppercase}
+.vis-carte small{color:var(--gris-txt);font-size:12px}
+.vis-bt{display:flex;gap:6px;margin-top:8px}
+.vis-bt button{border:1px solid var(--gris-2);background:#fff;border-radius:6px;padding:5px 10px;font-size:11px;font-weight:800;cursor:pointer}
+.vis-bt button:hover{border-color:#000}
+.vis-bt .zip{background:#000;color:var(--jaune);border-color:#000}
+@media (max-width:820px){
+  .lu-ent{display:none}
+  .lu-ligne{grid-template-columns:44px minmax(0,1fr) auto;gap:4px 12px;padding:10px 12px}
+  .lu-ligne>a:first-child{grid-row:span 3}
+  .lu-d{font-size:12px;color:var(--gris-txt);font-weight:400}
+  .lu-s{grid-column:2}
+  .lu-p{grid-column:3;grid-row:1}
+  .lu-ba{grid-column:3;grid-row:2;justify-self:end;width:30px;height:30px}
+  .lu-ligne > .lu-d{grid-column:2}
+  .cmd .lu-ligne{grid-template-columns:1fr 1fr}
+}
+@media (max-width:820px){
+  .barre-cmd{display:flex;position:fixed;left:10px;right:10px;bottom:10px;z-index:70;align-items:center;gap:12px;background:#000;color:#fff;border-radius:16px;padding:8px 8px 8px 8px;box-shadow:0 14px 40px rgba(0,0,0,.45);transform:translateY(140%);transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+  .barre-cmd.prete{transform:none}
+  .barre-cmd.prete.cache{transform:translateY(140%)}
+  .barre-cmd img{width:38px;height:49px;object-fit:cover;border-radius:6px;flex:none}
+  .barre-cmd div{flex:1;min-width:0;display:grid}
+  .barre-cmd small{font-size:11px;color:#a8acb3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .barre-cmd b{font-size:18px;font-weight:800}
+  .barre-cmd b em{font-style:normal;font-size:11px;color:#a8acb3}
+  .barre-cmd .btn{height:44px;padding:0 18px;font-size:13px}
+}
+@media (min-width:1500px){
+  .hero .wrap{grid-template-columns:minmax(0,1fr) 330px 270px !important;gap:48px}
+  .hero-suite{display:grid;gap:12px;align-self:center;border-left:1px solid rgba(255,255,255,.12);padding-left:28px}
+  .hero-suite .kicker{margin-bottom:4px}
+  .hero-suite button{display:flex;gap:14px;align-items:center;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:var(--rayon);padding:10px;color:#fff;text-align:left;cursor:pointer;transition:.2s;font:inherit}
+  .hero-suite button:hover{background:rgba(255,255,255,.1);border-color:var(--jaune);transform:translateX(-4px)}
+  .hero-suite img{width:58px;aspect-ratio:7/9;object-fit:cover;border-radius:4px;flex:none}
+  .hero-suite b{display:block;font-size:13px;text-transform:uppercase;line-height:1.2}
+  .hero-suite small{font-size:12px;color:#a8acb3}
+  .hero h1{font-size:clamp(48px,4.4vw,80px)}
+}
+
+/* ---------- Espace pro ---------- */
+.pro{background:var(--nuit);color:#fff;padding:28px 0}
+.pro .wrap{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px}
+.pro-card{background:var(--nuit-2);border:1px solid var(--nuit-3);border-radius:var(--rayon);padding:20px 22px;display:flex;gap:16px;align-items:center}
+.pro-card .ico{flex:none;width:46px;height:46px;border-radius:50%;background:rgba(240,205,39,.12);display:grid;place-items:center}
+.pro-card .ico svg{width:22px;height:22px;stroke:var(--jaune);fill:none;stroke-width:2}
+.pro-card h3{font-size:15px;text-transform:uppercase;letter-spacing:.06em}
+.pro-card p{font-size:13px;color:#a8acb3}
+.pro-card .lock{font-size:11px;color:var(--jaune);font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.pro-card select{margin-top:8px;width:100%;height:36px;border-radius:6px;background:#0d0f13;color:#fff;border:1px solid #333;padding:0 10px;font-size:13px}
+.pro-card a.more{margin-left:auto;font-size:13px;font-weight:700;color:var(--jaune);white-space:nowrap}
+
+/* ---------- Sections ---------- */
+section.bloc{padding:64px 0}
+section.bloc.gris{background:var(--gris-1)}
+section.bloc.sombre{background:var(--nuit);color:#fff}
+.titre-bloc{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:28px;flex-wrap:wrap}
+.titre-bloc h2{font-size:30px;text-transform:uppercase;letter-spacing:.04em;font-weight:800;line-height:1}
+.titre-bloc h2 span{display:block;width:48px;height:4px;background:var(--jaune);margin-top:12px}
+.tabs{display:flex;gap:6px;background:#fff;border:1px solid var(--gris-2);border-radius:24px;padding:4px}
+.tabs button{border:0;background:none;padding:8px 18px;border-radius:20px;font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.05em;cursor:pointer;color:var(--gris-txt)}
+.tabs button.on{background:#000;color:var(--jaune)}
+.lien-tout{font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.06em;border-bottom:2px solid var(--jaune);padding-bottom:2px}
+
+/* Carrousel */
+.rail-wrap{position:relative}
+.rail{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 6*18px)/7);gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:6px}
+.rail::-webkit-scrollbar{display:none}
+.rail > *{scroll-snap-align:start}
+.rail-nav{position:absolute;top:38%;width:44px;height:44px;border-radius:50%;border:0;background:#000;color:var(--jaune);display:grid;place-items:center;cursor:pointer;box-shadow:var(--ombre);z-index:2}
+.rail-nav svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2.5}
+.rail-nav.prev{left:-22px}.rail-nav.next{right:-22px}
+
+/* Carte film */
+.carte{display:flex;flex-direction:column;cursor:pointer;min-width:0}
+.carte .vis{position:relative;aspect-ratio:7/9;border-radius:6px;overflow:hidden;background:#1b1f26;box-shadow:0 2px 6px rgba(0,0,0,.10),0 8px 20px rgba(0,0,0,.08);transition:transform .25s,box-shadow .25s}
+.carte .vis img{width:100%;height:100%;object-fit:cover;object-position:center}
+.carte:hover .vis{transform:translateY(-4px);box-shadow:0 4px 10px rgba(0,0,0,.14),0 16px 30px rgba(0,0,0,.14)}
+.carte .vis::after{content:"";position:absolute;inset:0;border-radius:6px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}
+/* Jaquettes horizontales : image entière sur fond flouté de la même image */
+.paysage{background:#111 !important}
+.paysage::before{content:"";position:absolute;inset:-20px;background:var(--bg) center/cover;filter:blur(18px) brightness(.55)}
+.paysage>:not(img){z-index:2}
+.paysage img{position:relative;z-index:1;object-fit:contain !important;object-position:center !important}
+.jaq.paysage,.edition .paysage{position:relative;overflow:hidden;border-radius:6px}
+.jaq.paysage{aspect-ratio:7/9;align-self:start;height:auto}
+.jaq.paysage img{height:100%;aspect-ratio:auto}
+:focus-visible{outline:3px solid var(--jaune);outline-offset:3px;border-radius:4px}
+.carte:focus-visible{outline-offset:6px}
+.carte .badge{position:absolute;top:8px;left:8px;background:var(--jaune);color:#000;font-size:9.5px;font-weight:800;letter-spacing:.08em;padding:3px 7px;border-radius:3px;text-transform:uppercase}
+.carte .badge.n{background:rgba(0,0,0,.82);color:var(--jaune)}
+.carte .info{padding:12px 2px 0;display:flex;flex-direction:column;gap:6px}
+.carte .date{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#7a6200}
+.carte h3{font-size:13.5px;font-weight:700;line-height:1.3;letter-spacing:.01em;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.6em}
+.carte .bas-carte{display:flex;align-items:center;justify-content:space-between;gap:8px;padding-top:8px;border-top:1px solid var(--gris-2);margin-top:2px}
+.carte .tags{font-size:11px;color:var(--gris-txt);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.carte .bas-carte{align-items:baseline}
+.carte .tags em{font-style:normal;font-weight:700;color:var(--txt)}
+.sombre .carte .tags em{color:#fff}
+.carte .prix{white-space:nowrap;font-size:11px;color:var(--gris-txt)}
+.carte .prix b{font-size:14px;font-weight:800;color:var(--txt);letter-spacing:-.01em;margin:0 2px 0 3px}
+.carte .prix s{margin-right:4px}
+.carte .prix.baisse b{color:#b3261e}
+.sombre .carte .prix b{color:#fff}
+.sombre .carte .date{color:var(--jaune)}
+.sombre .carte .bas-carte{border-color:var(--nuit-3)}
+.sombre .carte .tags{color:#9aa0a8}
+
+/* Agenda prochainement */
+.agenda{display:grid;grid-template-columns:repeat(var(--cols,3),minmax(0,1fr));gap:20px;align-items:stretch}
+.jour{display:flex;flex-direction:column;background:var(--nuit-2);border:1px solid var(--nuit-3);border-radius:var(--rayon);padding:20px}
+.jour ul{flex:1}
+.jour .autres{margin-top:12px;padding-top:12px;border-top:1px solid var(--nuit-3);font-size:13px;font-weight:700;color:var(--jaune)}
+.jour .autres:hover{text-decoration:underline}
+.jour h3{display:flex;align-items:baseline;gap:10px;margin-bottom:14px;color:var(--jaune);text-transform:uppercase;font-size:14px;letter-spacing:.08em}
+.jour h3 b{font-size:34px;color:#fff;letter-spacing:0;line-height:1}
+.jour ul{list-style:none;display:grid;gap:10px}
+.jour li a{display:flex;gap:12px;align-items:center;padding:6px;border-radius:8px;transition:.15s}
+.jour li a:hover{background:var(--nuit-3)}
+.jour li img{width:40px;height:51px;object-fit:cover;border-radius:4px;flex:none}
+.jour li strong{display:block;font-size:13px;text-transform:uppercase}
+.jour li span{font-size:12px;color:#9aa0a8}
+
+/* ---------- Catalogue ---------- */
+.cat-layout{display:grid;grid-template-columns:260px 1fr;gap:36px;align-items:start}
+.filtres{position:sticky;top:96px;background:#fff;border:1px solid var(--gris-2);border-radius:var(--rayon);padding:22px}
+.filtres h3{font-size:13px;text-transform:uppercase;letter-spacing:.08em;margin-bottom:16px;display:flex;justify-content:space-between}
+.filtres h3 button{border:0;background:none;color:var(--gris-txt);font-size:12px;cursor:pointer;text-decoration:underline}
+.f-grp{margin-bottom:18px}
+.f-grp label.t{display:block;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--gris-txt);margin-bottom:8px}
+.f-grp select,.f-grp input[type=search]{width:100%;height:40px;border:1px solid var(--gris-2);border-radius:6px;padding:0 10px;background:#fff;font-size:14px}
+.pills{display:flex;flex-wrap:wrap;gap:6px}
+.pills button{border:1px solid var(--gris-2);background:#fff;border-radius:16px;padding:6px 12px;font-size:12px;font-weight:700;cursor:pointer}
+.pills button.on{background:#000;color:var(--jaune);border-color:#000}
+.cat-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px;gap:16px;flex-wrap:wrap}
+.cat-top .nb{color:var(--gris-txt);font-size:14px}
+.cat-top select{height:38px;border:1px solid var(--gris-2);border-radius:6px;padding:0 10px;background:#fff}
+.grille{display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:30px 18px}
+.combler{background:var(--nuit);color:#fff;border-radius:var(--rayon);padding:24px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:12px;min-height:220px;position:relative;overflow:hidden}
+.combler::after{content:"";position:absolute;right:-60px;bottom:-60px;width:200px;height:200px;border-radius:50%;border:40px solid var(--jaune);opacity:.12}
+.combler small{color:var(--jaune);font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.combler b{font-size:20px;text-transform:uppercase;line-height:1.15;max-width:320px}
+.combler .btn{height:40px;font-size:12px;position:relative;z-index:1}
+.vide{padding:60px;text-align:center;color:var(--gris-txt);grid-column:1/-1}
+.plus{display:flex;justify-content:center;margin-top:36px}
+
+/* ---------- Fiche ---------- */
+.fil{font-size:13px;color:var(--gris-txt);padding:18px 0}
+.fil a:hover{color:#000;text-decoration:underline}
+.fiche-head{background:#000;color:#fff;position:relative;overflow:hidden}
+.fiche-head .bg{position:absolute;inset:-40px;background-size:cover;background-position:center;filter:blur(50px) brightness(.3)}
+.fiche-head .wrap{position:relative;display:grid;grid-template-columns:220px 1fr;gap:44px;padding-top:48px;padding-bottom:48px}
+.fiche-head .jaq img{width:100%;aspect-ratio:7/9;object-fit:cover;object-position:center;border-radius:6px;box-shadow:0 24px 50px rgba(0,0,0,.6)}
+.fiche-head h1{font-size:clamp(30px,4vw,48px);line-height:1.05;text-transform:uppercase;font-weight:800;margin:10px 0 16px}
+.infos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 32px;margin:20px 0;font-size:14px}
+.infos dt{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--jaune)}
+.infos dd{color:#e4e4e4}
+.syn-long{color:#d0d0d0;max-width:1100px;font-size:15px}
+/* Bandes-annonces : vignette cliquable + lecteur en surimpression */
+.ba-carte{position:relative;display:block;width:100%;aspect-ratio:16/9;border:0;padding:0;border-radius:var(--rayon);overflow:hidden;background:#000;cursor:pointer;text-align:left;color:#fff;font:inherit;box-shadow:0 18px 40px rgba(0,0,0,.45);isolation:isolate}
+.ba-carte img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.01);transition:transform .7s cubic-bezier(.2,.7,.2,1),filter .4s;filter:saturate(.9) brightness(.85)}
+.ba-carte::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(to top,rgba(0,0,0,.9),rgba(0,0,0,.15) 55%,transparent)}
+.ba-carte::before{content:"";position:absolute;inset:0;z-index:3;border-radius:inherit;box-shadow:inset 0 0 0 0 var(--jaune);transition:box-shadow .3s;pointer-events:none}
+.ba-carte:hover img,.ba-carte:focus-visible img{transform:scale(1.07);filter:saturate(1.05) brightness(1)}
+.ba-carte:hover::before,.ba-carte:focus-visible::before{box-shadow:inset 0 0 0 3px var(--jaune)}
+.ba-play{position:absolute;z-index:2;left:50%;top:50%;width:62px;height:62px;transform:translate(-50%,-50%);border-radius:50%;background:var(--jaune);display:grid;place-items:center;animation:pouls 2.6s infinite;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.ba-play svg{width:24px;height:24px;fill:#000;margin-left:3px}
+.ba-carte:hover .ba-play{transform:translate(-50%,-50%) scale(1.14)}
+.ba-txt{position:absolute;z-index:2;left:18px;right:18px;bottom:14px;display:grid;gap:3px}
+.ba-txt small{color:var(--jaune);font-size:10px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+.ba-txt b{font-size:15px;text-transform:uppercase;line-height:1.15;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.ba-txt em{font-style:normal;font-size:12px;color:#b9bdc4}
+@keyframes pouls{0%{box-shadow:0 0 0 0 rgba(240,205,39,.55)}70%{box-shadow:0 0 0 18px rgba(240,205,39,0)}100%{box-shadow:0 0 0 0 rgba(240,205,39,0)}}
+section.bloc.noir{background:#000;color:#fff;position:relative;overflow:hidden}
+section.bloc.noir::before{content:"";position:absolute;left:-10%;top:-40%;width:60%;height:120%;background:radial-gradient(closest-side,rgba(240,205,39,.10),transparent);pointer-events:none}
+.ba-mosaique{position:relative;display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:16px}
+@media (max-width:1320px){.ba-mosaique{grid-template-columns:1.6fr 1fr 1fr}.ba-mosaique .ba-carte:nth-child(n+6){display:none}}
+.ba-mosaique .grand{grid-row:span 2;aspect-ratio:auto;height:100%;min-height:320px}
+.ba-mosaique .grand .ba-play{width:90px;height:90px}
+.ba-mosaique .grand .ba-play svg{width:34px;height:34px}
+.ba-mosaique .grand .ba-txt{left:30px;bottom:26px;right:30px}
+.ba-mosaique .grand .ba-txt b{font-size:clamp(22px,2.2vw,34px)}
+.ba-mosaique .grand .ba-txt small{font-size:12px}
+.fiche-head .wrap.avec-ba{grid-template-columns:220px minmax(0,1fr) minmax(320px,30%)}
+.fiche-ba{align-self:center;display:grid;gap:10px}
+.fiche-ba .ba-carte{box-shadow:0 30px 60px rgba(0,0,0,.6)}
+.fiche-ba p{font-size:12px;color:#9aa0a8;text-align:center}
+.lecteur{position:fixed;inset:0;z-index:200;background:rgba(0,0,0,.9);backdrop-filter:blur(8px);display:grid;place-items:center;padding:24px;opacity:0;pointer-events:none;transition:opacity .25s}
+.lecteur.on{opacity:1;pointer-events:auto}
+.lecteur-boite{width:min(100%,calc(78vh * 16 / 9),1400px);transform:translateY(18px) scale(.96);transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.lecteur.on .lecteur-boite{transform:none}
+.lecteur-tete{display:flex;justify-content:space-between;align-items:flex-end;color:#fff;margin-bottom:14px;gap:16px}
+.lecteur-tete small{display:block;color:var(--jaune);font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;margin-bottom:4px}
+.lecteur-tete b{font-size:clamp(18px,2vw,26px);text-transform:uppercase;line-height:1.1}
+.lecteur-tete .act{display:flex;gap:10px;align-items:center;flex:none}
+.lecteur-tete .act a{font-size:13px;font-weight:700;color:var(--jaune);white-space:nowrap}
+.lecteur-tete button{width:44px;height:44px;border-radius:50%;border:1px solid #444;background:none;color:#fff;font-size:22px;cursor:pointer;flex:none;line-height:1}
+.lecteur-tete button:hover{border-color:var(--jaune);color:var(--jaune)}
+.lecteur-video{aspect-ratio:16/9;background:#000;border-radius:var(--rayon);overflow:hidden;box-shadow:0 0 0 1px #222,0 40px 90px rgba(0,0,0,.7)}
+.lecteur-video iframe{width:100%;height:100%;border:0;display:block}
+.btn svg.play{width:16px;height:16px;fill:currentColor;stroke:none}
+.syn-long.court{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.voir{background:none;border:0;color:var(--jaune);font-weight:700;cursor:pointer;margin-top:6px;font-size:14px}
+.editions{display:grid;gap:14px}
+.edition{display:grid;grid-template-columns:90px 1fr auto;gap:24px;align-items:center;background:#fff;border:1px solid var(--gris-2);border-radius:var(--rayon);padding:18px 22px}
+.edition img{width:86px;height:110px;object-fit:cover;border-radius:4px}
+.edition h3{font-size:16px;text-transform:uppercase;letter-spacing:.03em}
+.edition .sortie{font-size:13px;color:var(--gris-txt);margin:2px 0 10px}
+.specs{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px}
+.specs span b{color:var(--gris-txt);font-weight:400;margin-right:4px}
+.specs .ean{color:var(--gris-txt)}
+.achat{text-align:right;display:grid;gap:10px;justify-items:end}
+.achat .p{font-size:24px;font-weight:800}
+.achat .p small{font-size:12px;font-weight:700;color:var(--gris-txt)}
+.achat .old{text-decoration:line-through;color:var(--gris-txt);font-size:13px}
+.qty{display:flex;align-items:center;border:1px solid var(--gris-2);border-radius:23px;overflow:hidden;height:40px}
+.qty button{width:36px;height:100%;border:0;background:#fff;cursor:pointer;font-size:18px}
+.qty input{width:40px;text-align:center;border:0;height:100%;-moz-appearance:textfield}
+.achat .ligne{display:flex;gap:10px;align-items:center}
+.achat .btn{height:40px;font-size:12px}
+.mat .prov{font-style:normal;font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;background:#fff4c2;color:#7a5b00;border-radius:10px;padding:2px 7px;margin-left:6px;vertical-align:middle}
+.materiel{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.mat{display:flex;gap:12px;align-items:center;border:1px solid var(--gris-2);border-radius:8px;padding:12px;background:#fff;font-size:13px}
+.mat .ext{flex:none;width:42px;height:42px;border-radius:6px;background:var(--gris-1);display:grid;place-items:center;font-size:10px;font-weight:800;color:var(--gris-txt)}
+.mat strong{display:block}
+.mat small{color:var(--gris-txt)}
+.mat.zip{background:#000;color:#fff;border-color:#000}
+.mat.zip .ext{background:var(--jaune);color:#000}
+.mat.zip small{color:#aaa}
+.verrou{display:flex;gap:16px;align-items:center;background:var(--gris-1);border-radius:var(--rayon);padding:18px 22px;font-size:14px;margin-bottom:14px}
+.verrou svg{width:24px;height:24px;stroke:#000;fill:none;stroke-width:2;flex:none}
+
+/* ---------- Pages simples ---------- */
+.page-tete{background:#000;color:#fff;padding-bottom:44px;position:relative;overflow:hidden}
+.page-tete::after{content:"";position:absolute;right:-120px;top:-140px;width:420px;height:420px;border-radius:50%;border:70px solid var(--jaune);opacity:.07;pointer-events:none}
+.page-tete .fil{color:#8d929a}
+.page-tete .fil a:hover{color:#fff}
+.page-tete h1{font-size:clamp(28px,4vw,44px);text-transform:uppercase;font-weight:800;line-height:1.05;letter-spacing:.02em}
+.page-tete h1::after{content:"";display:block;width:56px;height:4px;background:var(--jaune);margin-top:14px}
+.page-tete p{color:#c3c7cd;max-width:640px;margin-top:14px;font-size:16px}
+.page-corps{background:var(--gris-1)}
+.page-grid{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:28px;align-items:stretch}
+.page-main:has(.vide-etat){align-content:center}
+.carte-info.j li{color:#1a1a1a;font-weight:700}
+.page-main{background:#fff;border:1px solid var(--gris-2);border-radius:var(--rayon);padding:34px;display:grid;gap:14px;align-content:start;font-size:15px;line-height:1.6}
+.page-main h3{font-size:13px;text-transform:uppercase;letter-spacing:.1em;padding-top:14px;border-top:1px solid var(--gris-2);margin-top:6px}
+.page-main h3:first-child{border-top:0;padding-top:0;margin-top:0}
+.page-main .af{color:var(--gris-txt);font-style:italic}
+.page-main dl{display:grid;grid-template-columns:200px 1fr;gap:8px 20px}
+.page-main dt{color:var(--gris-txt);font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.05em}
+.page-aside{display:grid;gap:16px;align-content:start}
+.carte-info{background:var(--nuit);color:#fff;border-radius:var(--rayon);padding:24px;display:grid;gap:10px}
+.carte-info h4{font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:var(--jaune)}
+.carte-info p,.carte-info li{font-size:14px;color:#c3c7cd}
+.carte-info ul{list-style:none;display:grid;gap:8px}
+.carte-info a{color:#fff}
+.carte-info a:hover{color:var(--jaune)}
+.carte-info.j{background:var(--jaune);color:#000}
+.carte-info.j h4{color:#000}
+.carte-info.j p{color:#2a2a2a}
+.carte-info .btn{justify-self:start;margin-top:4px}
+.champ{width:100%;height:46px;border:1px solid var(--gris-2);border-radius:6px;padding:0 12px;font-size:15px;background:#fff;font-family:inherit}
+textarea.champ{height:auto;padding:12px}
+.champ:focus{outline:2px solid var(--jaune);border-color:transparent}
+.form label{display:grid;gap:6px;font-size:13px;font-weight:700}
+.form{display:grid;gap:14px}
+.form .deux{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.atouts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.atout{border:1px solid var(--gris-2);border-radius:var(--rayon);padding:18px;display:grid;gap:6px;background:#fff}
+.atout b{font-size:14px;text-transform:uppercase;letter-spacing:.04em}
+.atout span{font-size:13px;color:var(--gris-txt);line-height:1.45}
+.atout i{font-style:normal;width:34px;height:34px;border-radius:50%;background:var(--jaune);display:grid;place-items:center;font-weight:800;font-size:14px}
+.vide-etat{text-align:center;padding:30px 10px;display:grid;justify-items:center;gap:12px}
+.vide-etat svg{width:56px;height:56px;stroke:#c4c7cc;fill:none;stroke-width:1.6}
+.vide-etat h3{border:0;padding:0;margin:0;font-size:18px}
+.posters{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.posters a{position:relative;display:block;overflow:hidden;border-radius:4px}
+.posters img{width:100%;aspect-ratio:7/9;object-fit:cover;border-radius:4px;display:block}
+.chiffres{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.chiffres div{background:var(--gris-1);border-radius:var(--rayon);padding:18px;text-align:center}
+.chiffres b{display:block;font-size:30px;font-weight:800;line-height:1}
+.chiffres span{font-size:12px;color:var(--gris-txt);text-transform:uppercase;letter-spacing:.06em}
+
+/* ---------- Pied de page ---------- */
+footer.bas{background:#000;color:#bdbdbd;padding:56px 0 0;font-size:14px}
+footer .cols{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr 1fr;gap:32px}
+footer h4{color:#fff;font-size:12px;text-transform:uppercase;letter-spacing:.12em;margin-bottom:14px}
+footer ul{list-style:none;display:grid;gap:8px}
+footer a:hover{color:var(--jaune)}
+footer .svc a{color:#fff}
+footer .bas-bar{border-top:1px solid #1f1f1f;margin-top:44px;padding:20px 0;display:flex;justify-content:space-between;gap:16px;font-size:12px;color:#7c7c7c;flex-wrap:wrap}
+.social{display:flex;gap:10px;margin-top:16px}
+.social a{width:36px;height:36px;border-radius:50%;border:1px solid #333;display:grid;place-items:center}
+.social a:hover{border-color:var(--jaune)}
+.social svg{width:16px;height:16px;fill:#fff}
+
+/* ---------- Toast & tiroir ---------- */
+.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(120px);background:#000;color:#fff;padding:14px 20px;border-radius:30px;font-size:14px;display:flex;gap:10px;align-items:center;transition:.3s;z-index:100;box-shadow:var(--ombre)}
+.toast.on{transform:translateX(-50%) translateY(0)}
+.toast b{color:var(--jaune)}
+.tiroir{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:90;display:none}
+.tiroir.on{display:block}
+.tiroir nav{background:#000;width:84%;max-width:340px;height:100%;padding:24px;display:flex;flex-direction:column;gap:4px}
+.tiroir nav a{color:#fff;font-weight:700;text-transform:uppercase;letter-spacing:.06em;padding:14px 4px;border-bottom:1px solid #1d1d1d;font-size:15px}
+.tiroir nav a:hover{color:var(--jaune)}
+.maquette-note{position:fixed;right:16px;bottom:16px;z-index:80;background:#fff;border:1px solid var(--gris-2);border-left:4px solid var(--jaune);border-radius:8px;padding:10px 14px;font-size:12px;box-shadow:var(--ombre);max-width:260px}
+.maquette-note button{border:0;background:none;float:right;cursor:pointer;font-size:14px;margin-left:8px}
+
+/* ---------- Responsive ---------- */
+@media (min-width:1500px){
+  .hero .wrap{grid-template-columns:1fr 300px;min-height:500px}
+  .fiche-head .wrap{grid-template-columns:260px 1fr}
+  .cat-layout{grid-template-columns:280px 1fr}
+}
+.logo{flex:none}
+@media (max-width:1320px){
+  nav.main{display:none}
+  .burger{display:inline-flex}
+  .search{flex:1;width:auto}
+}
+@media (max-width:1100px){
+  .rail{grid-auto-columns:calc((100% - 5*18px)/6)}
+
+  .agenda{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .page-grid{grid-template-columns:minmax(0,1fr) 300px}
+  .fiche-head .wrap.avec-ba{grid-template-columns:200px minmax(0,1fr)}
+  .fiche-ba{grid-column:1/-1;width:min(100%,620px)}
+  footer .cols{grid-template-columns:1fr 1fr 1fr}
+}
+@media (max-width:820px){
+  .probar .contact{display:none}
+  .probar .wrap{justify-content:center;text-align:center}
+  .probar .long{display:none}
+  .hero p.syn{display:none}
+  .hero .chips{margin-bottom:20px}
+  .hero .jaq{width:120px !important}
+  .maquette-note{left:12px;right:12px;bottom:12px;max-width:none;font-size:11px}
+  header.top .wrap{gap:12px;height:64px}
+  .logo img{height:40px}
+  .actions .lbl{display:none}
+  .hero .wrap{grid-template-columns:1fr;min-height:0;gap:28px;padding-top:32px;padding-bottom:56px}
+  .hero .jaq{order:-1;width:130px}
+  .pro .wrap{grid-template-columns:1fr}
+  .cat-layout{grid-template-columns:1fr}
+  .filtres{position:static;padding:16px 18px}
+  .filtres h3{margin-bottom:0;cursor:pointer}
+  .filtres h3::after{content:"▾";margin-left:auto;padding-left:12px}
+  .filtres .f-grp{display:none}
+  .filtres.open .f-grp{display:block}
+  .filtres.open h3{margin-bottom:16px}
+  .grille{grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:24px 14px}
+  .rail{grid-auto-columns:34%}
+  .rail-nav{display:none}
+  .agenda{grid-template-columns:1fr}
+  .page-grid{grid-template-columns:1fr}
+  .page-main{padding:22px}
+  .atouts{grid-template-columns:1fr}
+  .page-tete{padding-bottom:28px}
+  .fiche-head .wrap{grid-template-columns:1fr;gap:24px}
+  .fiche-head .wrap.avec-ba{grid-template-columns:1fr}
+  .ba-mosaique{grid-template-columns:1fr 1fr;gap:12px}
+  .ba-mosaique .ba-carte:nth-child(n+6){display:none}
+  .ba-mosaique .grand{grid-column:1/-1;grid-row:auto;aspect-ratio:16/9;height:auto;min-height:0}
+  .ba-mosaique .grand .ba-play{width:70px;height:70px}
+  .ba-mosaique .grand .ba-txt{left:18px;bottom:16px}
+  .ba-mosaique .ba-carte:not(.grand) .ba-txt{left:10px;right:10px;bottom:8px}
+  .ba-mosaique .ba-carte:not(.grand) .ba-txt b{font-size:12px}
+  .ba-mosaique .ba-carte:not(.grand) .ba-txt em{display:none}
+  .ba-mosaique .ba-carte:not(.grand) .ba-play{width:44px;height:44px}
+  .ba-mosaique .ba-carte:not(.grand) .ba-play svg{width:18px;height:18px}
+  .lecteur{padding:12px}
+  .lecteur-tete .act a{display:none}
+  .fiche-head .jaq{width:150px}
+  .infos{grid-template-columns:1fr}
+  .edition{grid-template-columns:64px 1fr;gap:14px}
+  .edition img{width:64px;height:84px}
+  .achat{grid-column:1/-1;justify-items:stretch;text-align:left}
+  .achat .ligne{justify-content:space-between}
+  footer .cols{grid-template-columns:1fr 1fr}
+  section.bloc{padding:44px 0}
+  .titre-bloc h2{font-size:24px}
+}
+@media (max-width:480px){
+  .wrap{padding:0 16px}
+  .search{display:none}
+  .rech-mob{display:inline-flex}
+  .rech-grand{padding:4px 4px 4px 16px}
+  .rech-grand input{font-size:16px;height:42px}
+  .rech-grand .btn{height:42px;padding:0 14px;font-size:12px}
+  .actions{margin-left:auto}
+  .probar .wrap{font-size:12px}
+  footer .cols{grid-template-columns:1fr 1fr;gap:28px 18px}
+  footer .cols > div:first-child{grid-column:1/-1}
+  footer a{overflow-wrap:anywhere}
+  .form .deux{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<div class="probar">
+  <div class="wrap">
+    <a href="#/lineup"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span class="long">Espace professionnel : Line-up 2027 et books à télécharger</span><span class="court">Espace pro · Line-up 2027</span></a>
+    <div class="contact"><a href="tel:+33156431200">01 56 43 12 00</a><a href="#/contact"><span>Nous </span>contacter</a></div>
+  </div>
+</div>
+
+<header class="top">
+  <div class="wrap">
+    <button class="btn-ico burger" aria-label="Menu" onclick="tiroir(true)"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+    <a class="logo" href="#/" aria-label="Seven Sept, accueil"><img src="img/seven7-white.png" alt="Seven Sept"></a>
+    <nav class="main" aria-label="Navigation principale">
+      <a href="#/" data-r="">Accueil</a>
+      <a href="#/nouveautes" data-r="nouveautes">Nouveautés</a>
+      <a href="#/prochainement" data-r="prochainement">Prochainement</a>
+      <a href="#/catalogue" data-r="catalogue">Catalogue</a>
+      <a href="#/catalogue?support=Coffret" data-r="coffrets">Coffrets</a>
+      <a href="#/catalogue?baisse=1" data-r="baisses">Baisses de prix</a>
+    </nav>
+    <div class="search" role="search">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <label class="sr" for="q">Rechercher un titre, un réalisateur, un EAN</label>
+      <input id="q" type="search" placeholder="Titre, réalisateur, EAN…" autocomplete="off">
+      <div class="sugg" id="sugg"></div>
+    </div>
+    <div class="actions">
+      <a class="btn-ico rech-mob" href="#/recherche" aria-label="Rechercher"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></a>
+      <a class="btn-ico" id="lien-compte" href="#/connexion"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><span class="lbl">Se connecter</span></a>
+      <a class="btn-ico" href="#/panier" aria-label="Panier"><svg viewBox="0 0 24 24"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6"/><circle cx="10" cy="20" r="1.3"/><circle cx="17" cy="20" r="1.3"/></svg><span class="cart-count" id="cc">0</span></a>
+    </div>
+  </div>
+</header>
+
+<div class="tiroir" id="tiroir" onclick="if(event.target===this)tiroir(false)">
+  <nav aria-label="Menu mobile">
+    <img src="img/seven7-white.png" alt="Seven Sept" style="height:44px;width:auto;margin-bottom:16px">
+    <a href="#/">Accueil</a><a href="#/nouveautes">Nouveautés</a><a href="#/prochainement">Prochainement</a><a href="#/catalogue">Catalogue</a><a href="#/catalogue?support=Coffret">Coffrets</a><a href="#/catalogue?baisse=1">Baisses de prix</a><a href="#/lineup">Espace pro</a><a href="#/contact">Contact</a>
+  </nav>
+</div>
+
+<main id="app"></main>
+
+<footer class="bas">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <img src="img/seven7-white.png" alt="Seven Sept" style="height:56px;width:auto;margin-bottom:16px">
+        <p>Distributeur vidéo : DVD, Blu-ray et 4K Ultra HD pour les professionnels du commerce et de la location.</p>
+        <div class="social">
+          <a href="https://www.youtube.com/channel/UCCk_J48QxcTKrYyMciHSHaw" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8ZM9.7 15V9l5.8 3-5.8 3Z"/></svg></a>
+          <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.5h4V21H3V9.5Zm7 0h3.8v1.6h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.2c0-1.2 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4V9.5Z"/></svg></a>
+        </div>
+      </div>
+      <div class="svc"><h4>Service commercial</h4><ul><li><a href="mailto:commercial@sevensept.com">commercial@sevensept.com</a></li><li>01 56 43 12 00</li></ul></div>
+      <div class="svc"><h4>Service marketing</h4><ul><li><a href="mailto:marketing@sevensept.com">marketing@sevensept.com</a></li><li>01 56 43 12 00</li></ul></div>
+      <div class="svc"><h4>Service ADV</h4><ul><li><a href="mailto:adv@sevensept.com">adv@sevensept.com</a></li><li>01 56 43 12 00</li></ul></div>
+      <div><h4>Seven Sept</h4><ul><li><a href="#/a-propos">À propos</a></li><li><a href="#/contact">Contact</a></li><li><a href="#/mentions">Mentions légales</a></li><li><a href="#/cgv">Conditions générales de vente</a></li><li><a href="#/confidentialite">Politique de confidentialité</a></li></ul></div>
+    </div>
+    <div class="bas-bar"><span>© 2026 Seven Sept — 4 rue du Chevalier de Saint-George, 75001 Paris</span><span>Prix indiqués hors taxes, réservés aux professionnels.</span></div>
+  </div>
+</footer>
+
+<div class="toast" id="toast"></div>
+<div class="lecteur" id="lecteur" role="dialog" aria-modal="true" aria-labelledby="lt" onclick="if(event.target===this)baFermer()">
+  <div class="lecteur-boite">
+    <div class="lecteur-tete"><div><small>Bande-annonce</small><b id="lt"></b></div><div class="act"><a id="ly" href="#" target="_blank" rel="noopener">Voir sur YouTube ↗</a><a id="lf" href="#/" onclick="baFermer()">Voir la fiche →</a><button onclick="baFermer()" aria-label="Fermer">×</button></div></div>
+    <div class="lecteur-video" id="lv"></div>
+  </div>
+</div>
+<div class="maquette-note" id="note"><button onclick="this.parentNode.remove()" aria-label="Fermer">×</button><b>Maquette</b> : proposition de nouvelle présentation, construite avec les données réelles du site. Les commandes et connexions sont simulées.</div>
+
+<script src="data.js"></script>
+<script>
+const F = window.FILMS;
+const AUJ = '2026-12-04';
+const MOIS = ['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'];
+const MC = ['JANV.','FÉVR.','MARS','AVR.','MAI','JUIN','JUIL.','AOÛT','SEPT.','OCT.','NOV.','DÉC.'];
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const dLong = iso => { const [y,m,d] = iso.split('-'); return `${+d} ${MOIS[m-1]} ${y}`; };
+const titre = t => { // « ABANDON (L') » -> « L'ABANDON »
+  const m = t.match(/^(.*) \((L'|L’|LE|LA|LES|UN|UNE|DES|THE)\)(.*)$/i);
+  if (!m) return t;
+  const a = m[2].toUpperCase(); return (a.endsWith("'")||a.endsWith('’') ? a : a + ' ') + m[1] + m[3];
+};
+const fixUrl = u => (u||'').replace('https://www.sevensept.com','https://sevensept.com').trim();
+const prixNum = p => parseFloat(String(p).replace(',', '.')) || 0;
+const fmtPrix = n => n.toFixed(2).replace('.', ',') + ' €';
+const famille = s => { s = s.toLowerCase();
+  if (s.includes('coffret')) return 'Coffret';
+  if (s.includes('uhd') || s.includes('4k')) return '4K UHD';
+  if (s.includes('combo') || s.includes('collector') || s.includes('steelbook')) return 'Collector';
+  if (s.includes('blu')) return 'Blu-ray';
+  return 'DVD'; };
+const supports = f => [...new Set(f.produits.map(p => famille(p.support)))];
+const genres = f => f.genre.split(',').map(g => g.trim()).filter(g => g && !/^(a définir|acteur|3d|catégorie 3)$/i.test(g));
+const prixMin = f => Math.min(...f.produits.map(p => prixNum(p.prix)).filter(Boolean));
+const aVenir = f => f.sortie > AUJ;
+const hasBaisse = f => f.produits.some(p => p.ancien);
+F.forEach(f => { f.t = titre(f.titre); f.img = fixUrl(f.img); f.produits.forEach(p => p.thumb = fixUrl(p.thumb)); });
+
+window.fit = () => {};
+const FIT = `onload="fit(this)"`;
+const IMG_ERR = `this.onerror=null;this.src='img/favicon.png';this.style.objectFit='contain';this.style.padding='30%';this.style.background='#111'`;
+
+function prixHTML(f, pm) {
+  if (!pm || !isFinite(pm)) return '';
+  const p = f.produits.find(x => prixNum(x.prix) === pm);
+  const old = p && p.ancien ? p.ancien.replace(/\s*€.*$/, '') + ' €' : '';
+  const plusieurs = new Set(f.produits.map(x => x.prix)).size > 1;
+  return `<span class="prix${old ? ' baisse' : ''}">${old ? `<s>${esc(old)}</s>` : (plusieurs ? 'dès' : '')}<b>${pm.toFixed(2).replace('.', ',')} €</b>HT</span>`;
+}
+function carte(f) {
+  const s = supports(f), pm = prixMin(f);
+  const badge = aVenir(f) ? `<span class="badge">À paraître</span>` : (f.sortie >= '2026-10-01' ? `<span class="badge n">Nouveauté</span>` : '');
+  const [y,m,d] = f.sortie.split('-');
+  return `<a class="carte" href="#/film/${f.slug}" title="${esc(f.t)}">
+    <div class="vis"><img loading="lazy" ${FIT} src="${esc(f.img)}" alt="Jaquette de ${esc(f.t)}" onerror="${IMG_ERR}">${badge}</div>
+    <div class="info">
+      <span class="date">${+d} ${MC[m-1].replace('.','').toLowerCase()} ${y}</span>
+      <h3>${esc(f.t)}</h3>
+      <div class="bas-carte"><span class="tags" title="${esc(s.join(' · '))}">${s[0] || ''}${s.length > 1 ? ` <em>+${s.length - 1}</em>` : ''}</span>${prixHTML(f, pm)}</div>
+    </div>
+  </a>`;
+}
+
+function rail(id, list) {
+  return `<div class="rail-wrap">
+    <button class="rail-nav prev" aria-label="Précédent" onclick="defile('${id}',-1)"><svg viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg></button>
+    <div class="rail" id="${id}">${list.map(carte).join('')}</div>
+    <button class="rail-nav next" aria-label="Suivant" onclick="defile('${id}',1)"><svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></button></div>`;
+}
+window.defile = (id, d) => { const r = document.getElementById(id); r.scrollBy({left: d * r.clientWidth * .85, behavior: 'smooth'}); };
+
+/* ---------- Accueil ---------- */
+const prochains = F.filter(aVenir).sort((a,b) => a.sortie.localeCompare(b.sortie));
+const nouveautes = F.filter(f => !aVenir(f)).sort((a,b) => b.sortie.localeCompare(a.sortie));
+// Mise en avant choisie par Seven Sept (modifiable ici), complétée automatiquement si besoin
+const A_LA_UNE = ['evil-dead-burn', 'abandon-l', 'gendarmes-les', 'battle-of-oslo'];
+const vedettes = A_LA_UNE.map(s => F.find(f => f.slug === s)).filter(Boolean);
+if (vedettes.length < 3) vedettes.push(...prochains.filter(f => f.synopsis && !vedettes.includes(f)).slice(0, 4 - vedettes.length));
+let heroI = 0, heroT;
+
+function heroHTML(f) {
+  const s = supports(f);
+  return `<div class="bg" style="background-image:url('${esc(f.img)}')"></div>
+  <div class="wrap">
+    <div>
+      <span class="kicker">${aVenir(f) ? 'Prochainement' : 'Nouveauté'} · ${esc(f.editeur)}</span>
+      <h1>${esc(f.t)}</h1>
+      <div class="meta"><span>Sortie le <b>${dLong(f.sortie)}</b></span>${f.real.length ? `<span>Un film de <b>${esc(f.real.join(', '))}</b></span>` : ''}${genres(f).length ? `<span>${esc(genres(f).join(' · '))}</span>` : ''}</div>
+      <p class="syn">${esc(f.synopsis)}</p>
+      <div class="chips">${s.map((x,i) => `<span class="chip ${i ? '' : 'j'}">${x}</span>`).join('')}</div>
+      <div class="cta">
+        <a class="btn btn-j" href="#/film/${f.slug}">Voir la fiche</a>
+        ${f.yt ? `<button class="btn btn-o" ${baAttr(f)}><svg class="play" viewBox="0 0 24 24"><path d="M7 4v16l13-8z"/></svg>Bande-annonce</button>` : ''}
+        <a class="btn btn-o" href="#/film/${f.slug}#materiel"><svg viewBox="0 0 24 24"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 21h16"/></svg>Matériel</a>
+      </div>
+    </div>
+    <a class="jaq" href="#/film/${f.slug}"><img ${FIT} src="${esc(f.img)}" alt="Jaquette de ${esc(f.t)}" onerror="${IMG_ERR}"></a>
+    <aside class="hero-suite" aria-label="Aussi à la une"><span class="kicker">Aussi à la une</span>
+      ${vedettes.map((v, i) => i === heroI ? '' : `<button onclick="heroGo(${i})"><img src="${esc(v.img)}" alt="" onerror="${IMG_ERR}"><span><b>${esc(v.t)}</b><small>${aVenir(v) ? 'Sortie le ' : 'Depuis le '}${dLong(v.sortie)}</small></span></button>`).join('')}
+    </aside>
+  </div>
+  <div class="dots">${vedettes.map((_,i) => `<button aria-label="Mise en avant ${i+1}" class="${i===heroI?'on':''}" onclick="heroGo(${i})"></button>`).join('')}</div>`;
+}
+window.heroGo = i => { heroI = i; const h = $('#hero'); if (h) h.innerHTML = heroHTML(vedettes[i]); clearInterval(heroT); heroT = setInterval(() => heroGo((heroI+1) % vedettes.length), 7000); };
+
+function proHTML() {
+  return `<section class="pro"><div class="wrap">
+    <div class="pro-card"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg></div>
+      <div><span class="lock">Accès réservé</span><h3>Line-up 2027</h3><p>Toutes nos sorties de l'année à venir.</p></div><a class="more" href="#/lineup">Accéder →</a></div>
+    <div class="pro-card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5v14Z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></div>
+      <div style="flex:1"><span class="lock">Clients connectés</span><h3>Books à télécharger</h3>
+      <select aria-label="Choisir un book" onchange="if(this.value)toast('Connectez-vous pour télécharger le <b>'+this.value+'</b>')"><option value="">Choisir un book…</option><option>Book Décembre 2026</option><option>Book Janvier 2027</option><option>Book Février 2027</option><option>Book Coffrets 2026</option></select></div></div>
+    <div class="pro-card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg></div>
+      <div><span class="lock">Ouvrir un compte</span><h3>Service commercial</h3><p>01 56 43 12 00 · commercial@sevensept.com</p></div></div>
+  </div></section>`;
+}
+
+function agendaHTML() {
+  const g = {}; prochains.forEach(f => (g[f.sortie] ||= []).push(f));
+  const tous = Object.keys(g).sort();
+  // nombre de jours choisi pour remplir des lignes complètes (pas de carte seule sur une ligne)
+  const n = tous.length >= 6 ? 6 : tous.length >= 4 ? 4 : tous.length;
+  const jours = tous.slice(0, n);
+  return `<div class="agenda" style="--cols:${n === 6 ? 3 : n}">${jours.map(j => { const [y,m,d] = j.split('-'); return `<div class="jour"><h3><b>${+d}</b>${MC[m-1]} ${y}</h3><ul>${g[j].slice(0,3).map(f => `<li><a href="#/film/${f.slug}"><img loading="lazy" src="${esc(f.img)}" alt="" onerror="${IMG_ERR}"><div><strong>${esc(f.t)}</strong><span>${esc(supports(f).join(' · '))}</span></div></a></li>`).join('')}</ul><a class="autres" href="#/prochainement">${g[j].length > 3 ? `+ ${g[j].length-3} autre${g[j].length-3>1?'s':''} titre${g[j].length-3>1?'s':''} ce jour-là →` : 'Toutes les sorties →'}</a></div>`; }).join('')}</div>`;
+}
+
+/* ---------- Bandes-annonces ---------- */
+const baAttr = f => `data-yt="${esc(f.yt)}" data-t="${esc(f.t)}" data-s="${esc(f.slug)}" onclick="ba(this.dataset)"`;
+const baCarte = (f, cls = '') => `<button class="ba-carte ${cls}" ${baAttr(f)} aria-label="Lire la bande-annonce de ${esc(f.t)}">
+  <img loading="lazy" src="https://i.ytimg.com/vi/${esc(f.yt)}/hqdefault.jpg" alt="" onerror="this.onerror=null;this.src='${esc(f.img)}'">
+  <span class="ba-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+  <span class="ba-txt"><small>Bande-annonce</small><b>${esc(f.t)}</b><em>${esc(f.editeur)}${aVenir(f) ? ' · sortie le ' + dLong(f.sortie) : ''}</em></span>
+</button>`;
+window.ba = d => {
+  $('#lt').textContent = d.t;
+  $('#lf').href = '#/film/' + d.s;
+  $('#ly').href = 'https://www.youtube.com/watch?v=' + encodeURIComponent(d.yt);
+  $('#lv').innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(d.yt)}?autoplay=1&rel=0&modestbranding=1" title="Bande-annonce de ${esc(d.t)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
+  $('#lecteur').classList.add('on'); document.body.style.overflow = 'hidden';
+  setTimeout(() => $('#lecteur button')?.focus(), 50);
+};
+window.baFermer = () => { $('#lecteur').classList.remove('on'); document.body.style.overflow = ''; setTimeout(() => { $('#lv').innerHTML = ''; }, 250); };
+addEventListener('keydown', e => { if (e.key === 'Escape' && $('#lecteur').classList.contains('on')) baFermer(); });
+function baSection() {
+  const L = [...F.filter(f => f.yt)].sort((a, b) => b.sortie.localeCompare(a.sortie)).slice(0, 7);
+  if (!L.length) return '';
+  return `<section class="bloc noir"><div class="wrap">
+    <div class="titre-bloc"><h2>Bandes-annonces<span></span></h2><span style="color:#9aa0a8;font-size:14px">Cliquez sur une vignette pour la lancer</span></div>
+    <div class="ba-mosaique">${L.map((f, i) => baCarte(f, i ? '' : 'grand')).join('')}</div>
+  </div></section>`;
+}
+
+function pageAccueil() {
+  return `<section class="hero" id="hero"></section>
+  ${proHTML()}
+  <section class="bloc gris"><div class="wrap">
+    <div class="titre-bloc"><h2>À l'affiche<span></span></h2>
+      <div class="tabs" role="tablist"><button class="on" onclick="ongl(this,'n')">Nouveautés</button><button onclick="ongl(this,'p')">Prochainement</button></div></div>
+    <div id="ong">${rail('r1', nouveautes.slice(0,18))}</div>
+  </div></section>
+  ${baSection()}
+  <section class="bloc"><div class="wrap">
+    <div class="titre-bloc"><h2>Coffrets & éditions collector<span></span></h2><a class="lien-tout" href="#/catalogue?support=Coffret">Voir tout</a></div>
+    ${rail('r2', F.filter(f => supports(f).some(s => s==='Coffret' || s==='Collector')).slice(0,14))}
+  </div></section>
+  <section class="bloc sombre"><div class="wrap">
+    <div class="titre-bloc"><h2>Calendrier des sorties<span></span></h2><a class="lien-tout" href="#/prochainement" style="color:#fff">Toutes les sorties</a></div>
+    ${agendaHTML()}
+  </div></section>`;
+}
+window.ongl = (b, k) => { b.parentNode.querySelectorAll('button').forEach(x => x.classList.toggle('on', x===b)); $('#ong').innerHTML = rail('r1', k==='n' ? nouveautes.slice(0,18) : prochains.slice(0,18)); };
+
+/* ---------- Catalogue ---------- */
+const ST = {q:'', annee:'', support:'', genre:'', editeur:'', baisse:false, tri:'recent', n:24};
+function opts(list, cur, vide) { return `<option value="">${vide}</option>` + list.map(v => `<option ${v===cur?'selected':''}>${esc(v)}</option>`).join(''); }
+function filtrer() {
+  const q = ST.q.toLowerCase().normalize('NFD').replace(/\p{Diacritic}/gu,'');
+  let L = F.filter(f => {
+    if (q) { const h = (f.t+' '+f.real.join(' ')+' '+f.cast.join(' ')+' '+f.produits.map(p=>p.ean).join(' ')).toLowerCase().normalize('NFD').replace(/\p{Diacritic}/gu,''); if (!h.includes(q)) return false; }
+    if (ST.annee && !f.sortie.startsWith(ST.annee)) return false;
+    if (ST.support && !supports(f).includes(ST.support)) return false;
+    if (ST.genre && !genres(f).includes(ST.genre)) return false;
+    if (ST.editeur && f.editeur !== ST.editeur) return false;
+    if (ST.baisse && !hasBaisse(f)) return false;
+    return true; });
+  if (ST.tri === 'recent') L.sort((a,b) => b.sortie.localeCompare(a.sortie));
+  if (ST.tri === 'az') L.sort((a,b) => a.t.localeCompare(b.t,'fr'));
+  if (ST.tri === 'prix') L.sort((a,b) => prixMin(a) - prixMin(b));
+  return L;
+}
+function pageCatalogue(params) {
+  ST.support = params.get('support') ? (params.get('support')==='Coffret' ? 'Coffret' : params.get('support')) : ST.support;
+  ST.baisse = params.get('baisse') === '1';
+  const annees = [...new Set(F.map(f => f.sortie.slice(0,4)))].sort().reverse();
+  const gs = [...new Set(F.flatMap(genres))].sort((a,b)=>a.localeCompare(b,'fr'));
+  const eds = [...new Set(F.map(f => f.editeur).filter(Boolean))].sort();
+  const sup = ['DVD','Blu-ray','4K UHD','Collector','Coffret'];
+  return `<div class="wrap"><div class="fil"><a href="#/">Accueil</a> › Catalogue</div></div>
+  <section class="bloc" style="padding-top:8px"><div class="wrap">
+    <div class="titre-bloc"><h2>${ST.baisse ? 'Baisses de prix' : 'Catalogue'}<span></span></h2></div>
+    <div class="cat-layout">
+      <aside class="filtres" aria-label="Filtres">
+        <h3 onclick="if(event.target.tagName!=='BUTTON')this.parentNode.classList.toggle('open')">Filtrer <button onclick="raz()" style="margin-left:auto">Tout effacer</button></h3>
+        <div class="f-grp"><label class="t" for="fq">Recherche</label><input id="fq" type="search" value="${esc(ST.q)}" placeholder="Titre, acteur, EAN…" oninput="ST.q=this.value;ST.n=24;majGrille()"></div>
+        <div class="f-grp"><label class="t">Support</label><div class="pills">${sup.map(s => `<button class="${ST.support===s?'on':''}" onclick="ST.support=ST.support==='${s}'?'':'${s}';ST.n=24;this.parentNode.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b===this&&ST.support));majGrille()">${s}</button>`).join('')}</div></div>
+        <div class="f-grp"><label class="t" for="fa">Année de sortie</label><select id="fa" onchange="ST.annee=this.value;ST.n=24;majGrille()">${opts(annees, ST.annee, 'Toutes les années')}</select></div>
+        <div class="f-grp"><label class="t" for="fg">Genre</label><select id="fg" onchange="ST.genre=this.value;ST.n=24;majGrille()">${opts(gs, ST.genre, 'Tous les genres')}</select></div>
+        <div class="f-grp"><label class="t" for="fe">Éditeur</label><select id="fe" onchange="ST.editeur=this.value;ST.n=24;majGrille()">${opts(eds, ST.editeur, 'Tous les éditeurs')}</select></div>
+        <div class="f-grp"><label style="display:flex;gap:8px;align-items:center;font-size:14px;cursor:pointer"><input type="checkbox" ${ST.baisse?'checked':''} onchange="ST.baisse=this.checked;majGrille()"> Baisses de prix uniquement</label></div>
+      </aside>
+      <div>
+        <div class="cat-top"><span class="nb" id="nb"></span>
+          <label>Trier : <select onchange="ST.tri=this.value;majGrille()"><option value="recent">Plus récents</option><option value="az">Titre A → Z</option><option value="prix">Prix croissant</option></select></label></div>
+        <div class="grille" id="grille"></div>
+        <div class="plus" id="plus"></div>
+      </div>
+    </div>
+  </div></section>`;
+}
+window.majGrille = () => {
+  const L = filtrer();
+  $('#nb').textContent = `${L.length} titre${L.length>1?'s':''}`;
+  $('#grille').innerHTML = L.length ? L.slice(0, ST.n).map(carte).join('') : `<div class="vide">Aucun titre ne correspond à ces critères.</div>`;
+  $('#plus').innerHTML = L.length > ST.n ? `<button class="btn btn-n" onclick="ST.n+=24;majGrille()">Afficher plus de titres</button>` : '';
+  combler();
+};
+window.raz = () => { Object.assign(ST, {q:'',annee:'',support:'',genre:'',editeur:'',baisse:false,n:24}); location.hash = '#/catalogue'; route(); };
+
+/* Complète la dernière ligne d'une grille avec un encart, pour ne pas laisser de trou */
+function combler() {
+  document.querySelectorAll('.grille').forEach(g => {
+    g.querySelector('.combler')?.remove();
+    const cartes = g.querySelectorAll(':scope > .carte').length;
+    if (!cartes) return;
+    const cols = getComputedStyle(g).gridTemplateColumns.split(' ').length;
+    const reste = cartes % cols;
+    if (!reste) return;
+    const span = cols - reste;
+    const ici = location.hash.slice(2).split('?')[0];
+    const [lien, txt] = ici === 'nouveautes' ? ['#/prochainement', 'Découvrez les prochaines sorties'] : ici === 'prochainement' ? ['#/nouveautes', 'Découvrez les dernières nouveautés'] : ['#/lineup', 'Consultez la line-up 2027'];
+    g.insertAdjacentHTML('beforeend', `<a class="combler" href="${lien}" style="grid-column:span ${span}"><small>Seven Sept</small><b>${span > 1 ? txt : txt.replace('Découvrez les ', '')}</b><span class="btn btn-j">Voir →</span></a>`);
+  });
+}
+addEventListener('resize', () => { clearTimeout(combler._t); combler._t = setTimeout(combler, 150); });
+
+/* ---------- Liste simple (nouveautés / prochainement) ---------- */
+function pageListe(nom, list, sous) {
+  return `<div class="wrap"><div class="fil"><a href="#/">Accueil</a> › ${nom}</div></div>
+  <section class="bloc" style="padding-top:8px"><div class="wrap">
+    <div class="titre-bloc"><h2>${nom}<span></span></h2><span style="color:var(--gris-txt)">${sous}</span></div>
+    <div class="grille">${list.map(carte).join('')}</div></div></section>`;
+}
+
+/* ---------- Fiche ---------- */
+function libelleVisuel(p) { return `Jaquette ${p.support}`; }
+function pageFiche(slug) {
+  const f = F.find(x => x.slug === slug);
+  if (!f) return `<section class="bloc"><div class="wrap"><h2>Titre introuvable</h2><p><a class="lien-tout" href="#/catalogue">Retour au catalogue</a></p></div></section>`;
+  const info = [['Éditeur', f.editeur], ['Réalisation', f.real.join(', ')], ['Avec', f.cast.join(', ')], ['Genre', genres(f).join(', ')], ['Classification', f.classif], ['Sortie cinéma', f.cinema]].filter(x => x[1]);
+  const memes = F.filter(x => x !== f && genres(x).some(g => genres(f).includes(g))).slice(0, 12);
+  return `<div class="fiche-head"><div class="bg" style="background-image:url('${esc(f.img)}')"></div><div class="wrap${f.yt ? ' avec-ba' : ''}">
+    <div class="jaq"><img ${FIT} src="${esc(f.img)}" alt="Jaquette de ${esc(f.t)}" onerror="${IMG_ERR}"></div>
+    <div>
+      <div class="fil" style="padding:0;color:#aaa"><a href="#/">Accueil</a> › <a href="#/catalogue">Catalogue</a> › ${esc(f.t)}</div>
+      <h1>${esc(f.t)}</h1>
+      <div class="chips">${aVenir(f) ? `<span class="chip j">À paraître le ${dLong(f.sortie)}</span>` : `<span class="chip j">Disponible depuis le ${dLong(f.sortie)}</span>`}${supports(f).map(s => `<span class="chip">${s}</span>`).join('')}</div>
+      <dl class="infos">${info.map(([k,v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>
+      ${f.synopsis ? `<p class="syn-long court" id="syn">${esc(f.synopsis)}</p>${f.synopsis.length > 320 ? `<button class="voir" onclick="$('#syn').classList.toggle('court');this.textContent=this.textContent==='Lire la suite'?'Réduire':'Lire la suite'">Lire la suite</button>` : ''}` : `<p class="syn-long" style="color:#9aa0a8;font-style:italic">Résumé à venir.</p>`}
+    </div>
+    ${f.yt ? `<div class="fiche-ba">${baCarte(f)}<p>Cliquez pour lancer la bande-annonce</p></div>` : ''}
+    </div></div>
+
+  <section class="bloc gris" id="editions"><div class="wrap">
+    <div class="titre-bloc"><h2>Éditions disponibles<span></span></h2><span style="color:var(--gris-txt)">${f.produits.length} référence${f.produits.length>1?'s':''} · prix HT</span></div>
+    <div class="editions">${f.produits.map((p,i) => {
+      const specs = [['Durée', p.duree], ['Format', p.format], ['Langues', p.langue], ['Sous-titres', p.st]].filter(x => x[1]);
+      return `<article class="edition">
+        <img loading="lazy" src="${esc(f.img)}" alt="${esc(p.support)}" onerror="${IMG_ERR}">
+        <div><h3>${esc(p.support)}</h3><div class="sortie">Sortie le ${esc(p.date.replace(/(\d+) (\w+)\.? (\d{4})/, (m,d,mo,y)=>`${d} ${mo.toLowerCase()} ${y}`))}</div>
+          <div class="specs">${specs.map(([k,v]) => `<span><b>${k}</b>${esc(v)}</span>`).join('')}<span class="ean">EAN ${esc(p.ean)}</span></div></div>
+        <div class="achat">${p.ancien ? `<span class="old">${esc(p.ancien)}</span>` : ''}<span class="p">${esc(p.prix)} € <small>HT</small></span>
+          <div class="ligne"><div class="qty"><button aria-label="Moins" onclick="q(this,-1)">−</button><input aria-label="Quantité" type="number" min="1" value="1"><button aria-label="Plus" onclick="q(this,1)">+</button></div>
+          <button class="btn btn-j" onclick="ajout(this,'${esc(f.t).replace(/'/g,"\\'")}','${esc(p.support)}')">Ajouter</button></div></div>
+      </article>`; }).join('')}</div>
+  </div></section>
+
+  <section class="bloc" id="materiel"><div class="wrap">
+    <div class="titre-bloc"><h2>Matériel marketing<span></span></h2></div>
+    <div class="verrou"><svg viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><div><b>Visuels haute définition réservés aux clients.</b> Connectez-vous pour télécharger les jaquettes 2D et 3D et le pack complet.</div><a class="btn btn-n" style="margin-left:auto" href="#/connexion">Se connecter</a></div>
+    <div class="materiel">
+      ${(f.mat || []).map(m => `<div class="mat${m.type === 'ZIP' ? ' zip' : ''}"><span class="ext">${m.type === 'Affiche' ? 'AFF' : m.type === 'IMG' ? 'IMG' : esc(m.type)}</span><div><strong>${esc(m.label)}${m.provisoire ? ' <em class="prov">provisoire</em>' : ''}</strong><small>${[m.type === 'ZIP' ? 'Tous les visuels' : m.support, m.formats.join(' / ')].filter(Boolean).map(esc).join(' · ')}</small></div></div>`).join('')}
+    </div>
+  </div></section>
+
+  ${memes.length ? `<section class="bloc gris"><div class="wrap"><div class="titre-bloc"><h2>Dans le même genre<span></span></h2></div>${rail('r3', memes)}</div></section>` : ''}
+  <div class="barre-cmd" id="barre-cmd">
+    <img src="${esc(f.img)}" alt="" onerror="${IMG_ERR}">
+    <div><small>${f.produits.length} édition${f.produits.length > 1 ? 's' : ''} · ${esc(supports(f).join(', '))}</small><b>${new Set(f.produits.map(p => p.prix)).size > 1 ? 'dès ' : ''}${fmtPrix(prixMin(f))} <em>HT</em></b></div>
+    <a class="btn btn-j" href="#/film/${f.slug}" onclick="event.preventDefault();$('#editions').scrollIntoView({behavior:'smooth'})">Commander</a>
+  </div>`;
+}
+window.q = (b, d) => { const i = b.parentNode.querySelector('input'); i.value = Math.max(1, (+i.value||1) + d); };
+let panier = 0;
+window.ajout = (b, t, s) => { const n = +b.closest('.achat').querySelector('input').value || 1; panier += n; $('#cc').textContent = panier; toast(`<b>${n} × ${s}</b> ${t} ajouté au panier`); };
+window.toast = html => { const t = $('#toast'); t.innerHTML = html; t.classList.add('on'); clearTimeout(t._t); t._t = setTimeout(() => t.classList.remove('on'), 2600); };
+window.tiroir = on => $('#tiroir').classList.toggle('on', on);
+
+/* ---------- Pages simples ---------- */
+/* Mise en page commune : bandeau noir, contenu + colonne latérale, puis une sélection de titres pour ne jamais finir sur du vide */
+const ASIDE_CONTACT = `<div class="carte-info"><h4>Service commercial</h4><p>Du lundi au vendredi, 9 h 30 – 18 h</p><ul><li><a href="tel:+33156431200">01 56 43 12 00</a></li><li><a href="mailto:commercial@sevensept.com">commercial@sevensept.com</a></li></ul></div>
+  <div class="carte-info"><h4>Autres services</h4><ul><li>Marketing · <a href="mailto:marketing@sevensept.com">marketing@sevensept.com</a></li><li>ADV · <a href="mailto:adv@sevensept.com">adv@sevensept.com</a></li></ul></div>
+  <div class="carte-info j"><h4>Espace professionnel</h4><p>Line-up 2027, books mensuels et visuels HD réservés aux clients.</p><a class="btn btn-n" href="#/lineup">Découvrir</a></div>`;
+const asidePosters = (titreA, list) => `<div class="carte-info"><h4>${titreA}</h4><div class="posters">${list.slice(0,6).map(f => `<a href="#/film/${f.slug}" title="${esc(f.t)}"><img loading="lazy" ${FIT} src="${esc(f.img)}" alt="${esc(f.t)}" onerror="${IMG_ERR}"></a>`).join('')}</div><a class="btn btn-j" href="#/nouveautes" style="height:40px;font-size:12px">Voir les nouveautés</a></div>`;
+function pageTexte(titre, html, o = {}) {
+  const suite = o.suite === false ? '' : `<section class="bloc"><div class="wrap"><div class="titre-bloc"><h2>${o.suiteTitre || 'À découvrir'}<span></span></h2><a class="lien-tout" href="#/catalogue">Tout le catalogue</a></div>${rail('rp', (o.suiteListe || nouveautes).slice(0, 14))}</div></section>`;
+  return `<section class="page-tete"><div class="wrap"><div class="fil"><a href="#/">Accueil</a> › ${titre}</div><h1>${titre}</h1>${o.intro ? `<p>${o.intro}</p>` : ''}</div></section>
+  <section class="bloc page-corps" style="padding-top:36px"><div class="wrap page-grid"><div class="page-main">${html}</div><aside class="page-aside">${o.aside ?? ASIDE_CONTACT}</aside></div></section>${suite}`;
+}
+const AF = t => `<span class="af">[${t}]</span>`;
+const PAGES = {
+  lineup: () => pageTexte('Espace professionnel', `
+    <h3>Réservé à nos clients et partenaires</h3>
+    <p>Connectez-vous pour consulter la line-up de l'année, télécharger les books mensuels et récupérer tous les visuels en haute définition.</p>
+    <div class="atouts">
+      <div class="atout"><i>1</i><b>Line-up 2027</b><span>Toutes les sorties de l'année à venir, mises à jour chaque mois.</span></div>
+      <div class="atout"><i>2</i><b>Books mensuels</b><span>Le book du mois en PDF, avec prix, dates et argumentaires.</span></div>
+      <div class="atout"><i>3</i><b>Visuels HD</b><span>Jaquettes 2D et 3D, packs zip complets pour chaque titre.</span></div>
+    </div>
+    <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:6px"><a class="btn btn-j" href="#/connexion">Se connecter</a><a class="btn btn-n" href="#/contact">Demander un accès</a></div>`,
+    { intro: 'La line-up, les books et le matériel marketing, au même endroit.', aside: asidePosters('Prochaines sorties', prochains), suiteTitre: 'Prochainement', suiteListe: prochains }),
+  connexion: () => pageTexte('Se connecter', `
+    <h3>Accès client</h3>
+    <form class="form" onsubmit="event.preventDefault();seConnecter()">
+      <label>Identifiant<input class="champ" autocomplete="off"></label>
+      <label>Mot de passe<input class="champ" type="password" autocomplete="off"></label>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap"><button class="btn btn-j">Se connecter</button><a href="#/contact" style="font-size:14px;text-decoration:underline;color:var(--gris-txt)">Mot de passe oublié ?</a></div>
+    </form>
+    <h3>Pas encore client ?</h3>
+    <p>Ouvrez un compte professionnel pour commander en ligne et accéder à l'espace pro.</p>
+    <a class="btn btn-n" href="#/contact" style="justify-self:start">Ouvrir un compte</a>`,
+    { intro: 'Commandes, line-up, books et visuels HD.', aside: `<div class="carte-info j"><h4>Avec votre compte</h4><ul><li>✓ Commande en ligne, prix HT</li><li>✓ Line-up 2027 et books</li><li>✓ Visuels HD et packs zip</li><li>✓ Suivi de vos commandes</li></ul></div>` + asidePosters('Nouveautés', nouveautes) }),
+  panier: () => pageTexte('Panier', panier
+    ? `<h3>Votre sélection</h3><p>${panier} article${panier>1?'s':''} dans le panier (maquette).</p><a class="btn btn-j" href="#/connexion" style="justify-self:start">Valider la commande</a>`
+    : `<div class="vide-etat"><svg viewBox="0 0 24 24"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6"/><circle cx="10" cy="20" r="1.3"/><circle cx="17" cy="20" r="1.3"/></svg><h3>Votre panier est vide</h3><p style="color:var(--gris-txt);max-width:420px">Parcourez le catalogue ou les nouveautés, puis ajoutez les éditions qui vous intéressent depuis chaque fiche.</p><div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center"><a class="btn btn-j" href="#/nouveautes">Nouveautés</a><a class="btn btn-n" href="#/catalogue">Catalogue</a></div></div>`,
+    { suiteTitre: 'Nouveautés du moment' }),
+  contact: () => pageTexte('Contact', `
+    <h3>Écrivez-nous</h3>
+    <form class="form" onsubmit="event.preventDefault();toast('Maquette : message non envoyé')">
+      <div class="deux"><label>Nom<input class="champ"></label><label>Société<input class="champ"></label></div>
+      <div class="deux"><label>E-mail<input class="champ" type="email"></label><label>Téléphone<input class="champ" type="tel"></label></div>
+      <label>Objet<select class="champ"><option>Demande de renseignement</option><option>Création de compte</option><option>Suivi de commande</option><option>Matériel marketing</option><option>Autre</option></select></label>
+      <label>Message<textarea class="champ" rows="6"></textarea></label>
+      <button class="btn btn-j" style="justify-self:start">Envoyer</button>
+    </form>`,
+    { intro: 'Questions, suivi de commande ou ouverture de compte : notre équipe vous répond.' }),
+  'a-propos': () => pageTexte('À propos', `
+    <h3>Seven Sept</h3>
+    <p>Seven Sept distribue en DVD, Blu-ray et 4K Ultra HD les films de ses éditeurs partenaires auprès des professionnels du commerce et de la location. ${AF('texte à valider par Seven Sept')}</p>
+    <div class="chiffres"><div><b>2 300+</b><span>titres au catalogue</span></div><div><b>3</b><span>supports : DVD, Blu-ray, 4K</span></div><div><b>2027</b><span>line-up en ligne</span></div></div>
+    <h3>Parmi nos éditeurs</h3>
+    <p>${[...new Set(F.map(f => f.editeur).filter(Boolean))].sort().map(esc).join(' · ')}</p>`,
+    { intro: 'Distributeur vidéo pour les professionnels.' }),
+  mentions: () => pageTexte('Mentions légales', `
+    <h3>Éditeur du site</h3>
+    <dl><dt>Société</dt><dd>Seven Sept, ${AF('forme juridique')} au capital de ${AF('montant')} €</dd><dt>Siège</dt><dd>4 rue du Chevalier de Saint-George, 75001 Paris</dd><dt>RCS</dt><dd>${AF('numéro RCS')}</dd><dt>TVA</dt><dd>${AF('numéro de TVA')}</dd><dt>Directeur de la publication</dt><dd>${AF('nom')}</dd><dt>Contact</dt><dd>commercial@sevensept.com · 01 56 43 12 00</dd></dl>
+    <h3>Hébergement</h3>
+    <dl><dt>Hébergeur</dt><dd>OVH SAS, 2 rue Kellermann, 59100 Roubaix</dd></dl>
+    <h3>Propriété intellectuelle</h3>
+    <p>Les visuels et textes présentés appartiennent à leurs ayants droit. ${AF('texte à valider')}</p>`,
+    { aside: ASIDE_CONTACT }),
+  cgv: () => pageTexte('Conditions générales de vente', ['Objet', 'Ouverture de compte', 'Commandes', 'Prix', 'Livraison', 'Paiement', 'Retours'].map(t => `<h3>${t}</h3><p>${AF('texte à fournir')}</p>`).join(''), { intro: 'Applicables aux commandes passées par les professionnels.' }),
+  confidentialite: () => pageTexte('Politique de confidentialité', ['Données collectées', 'Utilisation', 'Durée de conservation', 'Cookies et mesure d\'audience', 'Vos droits'].map(t => `<h3>${t}</h3><p>${AF('texte à fournir')}</p>`).join('')),
+};
+
+/* ---------- Espace professionnel (connexion simulée) ---------- */
+let connecte = sessionStorage.getItem('s7-connecte') === '1';
+window.seConnecter = () => { connecte = true; sessionStorage.setItem('s7-connecte', '1'); toast('Bienvenue dans votre <b>espace professionnel</b>'); location.hash = '#/espace-pro'; };
+window.seDeconnecter = () => { connecte = false; sessionStorage.removeItem('s7-connecte'); toast('Vous êtes déconnecté'); location.hash = '#/'; };
+const majCompte = () => { const a = $('#lien-compte'); a.href = connecte ? '#/espace-pro' : '#/connexion'; a.querySelector('.lbl').textContent = connecte ? 'Mon espace' : 'Se connecter'; a.classList.toggle('connecte', connecte); };
+window.telecharge = n => toast(`Maquette : téléchargement de <b>${esc(n)}</b> simulé`);
+const BOOKS = [['Décembre 2026', '2026-12'], ['Janvier 2027', '2027-01'], ['Février 2027', '2027-02'], ['Coffrets & collectors 2026', 'coffrets']];
+function pageEspacePro(onglet) {
+  const o = ['lineup', 'books', 'visuels', 'commandes'].includes(onglet) ? onglet : 'lineup';
+  const lu = F.filter(f => f.sortie >= '2026-12-01').sort((a, b) => a.sortie.localeCompare(b.sortie));
+  const mois = {}; lu.forEach(f => (mois[f.sortie.slice(0, 7)] ||= []).push(f));
+  const ligne = f => `<div class="lu-ligne"><a href="#/film/${f.slug}" tabindex="-1"><img loading="lazy" src="${esc(f.img)}" alt="" onerror="${IMG_ERR}"></a><a class="lu-t" href="#/film/${f.slug}"><b>${esc(f.t)}</b><small>${esc(f.editeur)}${f.real.length ? ' · ' + esc(f.real[0]) : ''}</small></a><span class="lu-d">${dLong(f.sortie)}</span><span class="lu-s">${supports(f).map(s => `<i>${s}</i>`).join('')}</span><span class="lu-p">${fmtPrix(prixMin(f))} <small>HT</small></span>${f.yt ? `<button class="lu-ba" ${baAttr(f)} aria-label="Bande-annonce de ${esc(f.t)}">▶</button>` : '<span></span>'}</div>`;
+  const vues = {
+    lineup: `<div class="ep-barre"><p><b>${lu.length} titres</b> à paraître, de décembre 2026 à ${(() => { const m = Object.keys(mois).pop(); return m ? MOIS[+m.slice(5) - 1] + ' ' + m.slice(0, 4) : ''; })()}.</p><div><button class="btn btn-n" onclick="telecharge('Line-up 2027.xlsx')">Excel</button><button class="btn btn-j" onclick="telecharge('Line-up 2027.pdf')">PDF</button></div></div>
+      ${Object.entries(mois).map(([m, L]) => `<div class="lu-mois"><h3><b>${MOIS[+m.slice(5) - 1]}</b> ${m.slice(0, 4)} <span>${L.length} titre${L.length > 1 ? 's' : ''}</span></h3><div class="lu-tab"><div class="lu-ent"><span></span><span>Titre</span><span>Sortie</span><span>Supports</span><span>Prix</span><span></span></div>${L.map(ligne).join('')}</div></div>`).join('')}`,
+    books: `<div class="books">${BOOKS.map(([n, k]) => { const L = (k === 'coffrets' ? F.filter(f => supports(f).includes('Coffret')) : F.filter(f => f.sortie.startsWith(k))).slice(0, 4); const nb = L.length; if (L.length < 4) L.push(...F.filter(f => !L.includes(f) && f.yt && f.sortie < '2026-12').slice(0, 4 - L.length)); return `<div class="book"><div class="book-couv">${L.map(f => `<img src="${esc(f.img)}" alt="" onerror="${IMG_ERR}">`).join('')}<span>BOOK<br><b>${n}</b></span></div><div class="book-pied"><div><b>Book ${n}</b><small>PDF · ${k === 'coffrets' ? 24 : 18 + nb * 2} pages</small></div><button class="btn btn-j" onclick="telecharge('Book ${n}.pdf')">Télécharger</button></div></div>`; }).join('')}</div>`,
+    visuels: `<p class="ep-intro">Jaquettes 2D et 3D en haute définition et pack complet pour chaque sortie.</p><div class="vis-grille">${lu.slice(0, 18).map(f => `<div class="vis-carte"><img loading="lazy" src="${esc(f.img)}" alt="" onerror="${IMG_ERR}"><div><b>${esc(f.t)}</b><small>${dLong(f.sortie)}</small><div class="vis-bt"><button onclick="telecharge('${esc(f.t).replace(/'/g, "\\'")} — 2D')">2D</button><button onclick="telecharge('${esc(f.t).replace(/'/g, "\\'")} — 3D')">3D</button><button class="zip" onclick="telecharge('${esc(f.t).replace(/'/g, "\\'")}.zip')">ZIP</button></div></div></div>`).join('')}</div>`,
+    commandes: `<div class="lu-tab cmd"><div class="lu-ent"><span>N°</span><span>Date</span><span>Articles</span><span>Montant HT</span><span>Statut</span></div>${[['S7-26-1184', '2 déc. 2026', 14, '211,86', 'Expédiée'], ['S7-26-1142', '24 nov. 2026', 6, '98,34', 'Livrée'], ['S7-26-1093', '12 nov. 2026', 22, '347,10', 'Livrée']].map(c => `<div class="lu-ligne"><span><b>${c[0]}</b></span><span>${c[1]}</span><span>${c[2]} articles</span><span>${c[3]} €</span><span><i class="${c[4] === 'Livrée' ? 'ok' : ''}">${c[4]}</i></span></div>`).join('')}</div><p class="ep-intro" style="margin-top:14px">Commandes fictives, pour la démonstration.</p>`,
+  };
+  const ong = [['lineup', 'Line-up 2027'], ['books', 'Books'], ['visuels', 'Visuels HD'], ['commandes', 'Mes commandes']];
+  return `<section class="page-tete ep-tete"><div class="wrap"><div class="fil"><a href="#/">Accueil</a> › Espace professionnel</div>
+    <div class="ep-haut"><div><span class="kicker">Espace professionnel</span><h1>Bonjour, Vidéo Club Démo</h1><p>Compte client n° 004512 · Commercial : service commercial Seven Sept</p></div><button class="btn btn-o" onclick="seDeconnecter()">Se déconnecter</button></div>
+    <nav class="ep-onglets">${ong.map(([k, n]) => `<a href="#/espace-pro?onglet=${k}" class="${k === o ? 'on' : ''}">${n}</a>`).join('')}</nav></div></section>
+  <section class="bloc page-corps" style="padding-top:32px"><div class="wrap">${vues[o]}</div></section>`;
+}
+
+/* ---------- Recherche ---------- */
+const norm = s => String(s || '').toLowerCase().normalize('NFD').replace(/\p{Diacritic}/gu, '').replace(/[’']/g, ' ');
+const versRecherche = v => { location.hash = '#/recherche?q=' + encodeURIComponent(v.trim()); };
+function chercher(q) {
+  const mots = norm(q).split(/\s+/).filter(Boolean);
+  if (!mots.length) return { titres: [], personnes: [] };
+  const titres = F.map(f => {
+    const t = norm(f.t + ' ' + f.titre), gens = norm(f.real.join(' ') + ' ' + f.cast.join(' ')), ean = f.produits.map(p => p.ean).join(' ');
+    if (!mots.every(m => (t + ' ' + gens + ' ' + ean + ' ' + norm(f.editeur)).includes(m))) return null;
+    const score = (mots.every(m => t.includes(m)) ? 10 : 0) + (t.startsWith(mots[0]) ? 5 : 0) + (aVenir(f) ? 1 : 0);
+    return { f, score };
+  }).filter(Boolean).sort((a, b) => b.score - a.score || b.f.sortie.localeCompare(a.f.sortie)).map(x => x.f);
+  const P = {};
+  F.forEach(f => [...f.real.map(n => [n, 'Réalisation']), ...f.cast.map(n => [n, 'Interprète'])].forEach(([n, r]) => {
+    if (mots.every(m => norm(n).includes(m))) { const k = norm(n); (P[k] ||= { nom: n, role: r, films: new Set() }).films.add(f); }
+  }));
+  return { titres, personnes: Object.values(P).sort((a, b) => b.films.size - a.films.size).slice(0, 8) };
+}
+const surligne = (txt, q) => { let h = esc(txt); norm(q).split(/\s+/).filter(m => m.length > 1).forEach(m => { const i = norm(txt).indexOf(m); if (i >= 0) h = esc(txt.slice(0, i)) + '<mark>' + esc(txt.slice(i, i + m.length)) + '</mark>' + esc(txt.slice(i + m.length)); }); return h; };
+function pageRecherche(q) {
+  const { titres, personnes } = chercher(q);
+  const idees = ['Pat Patrouille', 'John Woo', 'Coffret', 'Western', 'Evil Dead'];
+  const tete = `<section class="page-tete rech-tete"><div class="wrap"><div class="fil"><a href="#/">Accueil</a> › Recherche</div>
+    <h1>${q ? `Résultats pour « ${esc(q)} »` : 'Rechercher'}</h1>
+    <form class="rech-grand" onsubmit="event.preventDefault();versRecherche(this.q.value)"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input name="q" value="${esc(q)}" placeholder="Titre, réalisateur, acteur, EAN…" aria-label="Rechercher"><button class="btn btn-j">Rechercher</button></form>
+    <div class="rech-idees"><span>Idées :</span>${idees.map(i => `<a href="#/recherche?q=${encodeURIComponent(i)}">${i}</a>`).join('')}</div></div></section>`;
+  if (!titres.length && !personnes.length) return tete + `<section class="bloc page-corps"><div class="wrap"><div class="page-main"><div class="vide-etat"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><h3>${q ? 'Aucun titre ne correspond' : 'Que cherchez-vous ?'}</h3><p style="color:var(--gris-txt);max-width:480px">${q ? 'Vérifiez l\'orthographe, essayez un seul mot, le nom d\'un réalisateur ou un code EAN.' : 'Tapez un titre, un nom ou un code EAN.'}</p><a class="btn btn-n" href="#/catalogue">Parcourir le catalogue</a></div></div></div></section>
+    <section class="bloc"><div class="wrap"><div class="titre-bloc"><h2>Prochaines sorties<span></span></h2></div>${rail('rr', prochains.slice(0, 14))}</div></section>`;
+  return tete + `<section class="bloc" style="padding-top:36px"><div class="wrap">
+    ${personnes.length ? `<div class="rech-pers"><h3>Personnes</h3><div>${personnes.map(p => `<a href="#/recherche?q=${encodeURIComponent(p.nom)}"><b>${surligne(p.nom, q)}</b><small>${p.role} · ${p.films.size} titre${p.films.size > 1 ? 's' : ''}</small></a>`).join('')}</div></div>` : ''}
+    <div class="cat-top"><span class="nb"><b>${titres.length}</b> titre${titres.length > 1 ? 's' : ''}</span>${titres.length ? `<a class="lien-tout" href="#/catalogue" onclick="ST.q=${esc(JSON.stringify(q))}">Affiner dans le catalogue →</a>` : ''}</div>
+    <div class="grille">${titres.map(carte).join('')}</div>
+  </div></section>`;
+}
+const qi = $('#q'), sg = $('#sugg');
+qi.addEventListener('input', () => {
+  const v = qi.value.trim();
+  if (v.length < 2) { sg.style.display = 'none'; return; }
+  const { titres, personnes } = chercher(v);
+  const L = titres.slice(0, 6);
+  sg.innerHTML = (L.length || personnes.length)
+    ? L.map(f => `<a href="#/film/${f.slug}"><img src="${esc(f.img)}" alt="" onerror="${IMG_ERR}"><div><b>${surligne(f.t, v)}</b><small>${dLong(f.sortie)} · ${esc(supports(f).join(', '))}</small></div></a>`).join('')
+      + personnes.slice(0, 2).map(p => `<a href="#/recherche?q=${encodeURIComponent(p.nom)}"><span class="ico-pers">${esc(p.nom.split(' ').map(x => x[0]).join('').slice(0, 2))}</span><div><b>${surligne(p.nom, v)}</b><small>${p.role} · ${p.films.size} titre${p.films.size > 1 ? 's' : ''}</small></div></a>`).join('')
+      + `<a href="#/recherche?q=${encodeURIComponent(v)}" class="sugg-tout">Voir les ${titres.length} résultat${titres.length > 1 ? 's' : ''} →</a>`
+    : `<a href="#/recherche?q=${encodeURIComponent(v)}" class="sugg-tout">Aucun titre direct · rechercher « ${esc(v)} »</a>`;
+  sg.style.display = 'block';
+});
+qi.addEventListener('keydown', e => { if (e.key === 'Enter') { versRecherche(qi.value); sg.style.display = 'none'; qi.blur(); } });
+document.addEventListener('click', e => { if (!e.target.closest('.search')) sg.style.display = 'none'; });
+
+/* ---------- Routeur ---------- */
+function route() {
+  const [path, qs] = location.hash.slice(2).split('?');
+  const params = new URLSearchParams(qs || ''), [p, arg] = (path || '').split('/');
+  const anchor = (location.hash.match(/#(materiel|bande)$/) || [])[1];
+  tiroir(false); sg.style.display = 'none'; clearInterval(heroT);
+  document.querySelectorAll('nav.main a').forEach(a => a.classList.toggle('on', a.dataset.r === (p === 'catalogue' && params.get('support') ? 'coffrets' : p === 'catalogue' && params.get('baisse') ? 'baisses' : p)));
+  const app = $('#app');
+  if (!p) { app.innerHTML = pageAccueil(); heroGo(0); }
+  else if (p === 'catalogue') { app.innerHTML = pageCatalogue(params); majGrille(); }
+  else if (p === 'nouveautes') app.innerHTML = pageListe('Nouveautés', nouveautes.slice(0, 32), 'Les dernières sorties');
+  else if (p === 'prochainement') app.innerHTML = pageListe('Prochainement', prochains, `${prochains.length} titres à paraître`);
+  else if (p === 'film') app.innerHTML = pageFiche(arg.replace(/#(materiel|bande)$/,''));
+  else if (p === 'espace-pro' || (p === 'lineup' && connecte)) app.innerHTML = connecte ? pageEspacePro(params.get('onglet')) : PAGES.connexion();
+  else if (p === 'connexion' && connecte) app.innerHTML = pageEspacePro();
+  else if (p === 'recherche') { app.innerHTML = pageRecherche(params.get('q') || ''); qi.value = params.get('q') || ''; }
+  else if (PAGES[p]) app.innerHTML = PAGES[p]();
+  else app.innerHTML = pageAccueil(), heroGo(0);
+  document.title = (p === 'film' ? (F.find(x => x.slug === (arg || '').replace(/#.*$/, ''))?.t || '') + ' — ' : '') + 'Seven Sept (maquette)';
+  combler(); majCompte();
+  // Barre « Commander » sur téléphone : visible tant que les éditions ne sont pas à l'écran
+  if ($('#barre-cmd')) {
+    const b = $('#barre-cmd'), cible = $('#editions');
+    const io = new IntersectionObserver(([e]) => b.classList.toggle('cache', e.isIntersecting || e.boundingClientRect.top < 0), { threshold: 0 });
+    io.observe(cible);
+    setTimeout(() => b.classList.add('prete'), 400);
+    $('#note')?.remove();
+  }
+  if (anchor === 'bande') { window.scrollTo(0, 0); setTimeout(() => $('.fiche-ba .ba-carte')?.click(), 300); }
+  else if (anchor) setTimeout(() => $('#' + anchor)?.scrollIntoView(), 50); else window.scrollTo(0, 0);
+}
+setTimeout(() => $('#note')?.remove(), 9000);
+addEventListener('hashchange', route);
+route();
+</script>
+</body>
+</html>

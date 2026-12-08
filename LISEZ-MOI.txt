@@ -1,0 +1,20 @@
+Maquette du site Seven Sept
+===========================
+
+Pour l'ouvrir : double-cliquez sur index.html.
+Elle s'ouvre dans votre navigateur (Chrome, Edge ou Firefox).
+
+- Gardez les fichiers ensemble : index.html, data.js et le dossier img.
+- Aucune installation n'est nécessaire.
+- Il faut une connexion internet pour les bandes-annonces YouTube.
+  Tout le reste fonctionne sans internet.
+- Si une bande-annonce ne se lance pas en ouvrant le fichier directement,
+  cliquez sur « Voir sur YouTube », ou ouvrez la maquette depuis un serveur
+  (voir plus bas).
+
+Ouvrir depuis un serveur (facultatif, si Python est installé) :
+  1. Ouvrez un terminal dans ce dossier.
+  2. Tapez : python -m http.server 8765
+  3. Allez sur http://localhost:8765
+
+Les commandes, la connexion et les téléchargements sont simulés.
