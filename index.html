@@ -313,6 +313,16 @@ section.bloc.sombre{background:var(--nuit);color:#fff}
 .plus{display:flex;justify-content:center;margin-top:36px}
 
 /* ---------- Fiche ---------- */
+.mois-nav{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:-8px 0 30px;padding:8px 0;position:sticky;top:76px;z-index:5;background:#fff}
+.mois-nav a{flex:none;padding:9px 14px;border:1px solid var(--gris-2);border-radius:20px;font-size:13px;font-weight:700;background:#fff;white-space:nowrap}
+.mois-nav a b{display:inline-grid;place-items:center;min-width:20px;height:20px;border-radius:10px;background:var(--jaune);font-size:11px;margin-left:4px}
+.mois-nav a:hover{border-color:#000}
+.mois-bloc{margin-bottom:44px;scroll-margin-top:150px}
+.mois-tete{display:flex;align-items:center;gap:12px;font-size:22px;text-transform:uppercase;letter-spacing:.04em;font-weight:800;padding-bottom:12px;margin-bottom:22px;border-bottom:2px solid #000}
+.mois-tete em{font-style:normal;font-size:11px;letter-spacing:.08em;background:var(--jaune);padding:4px 10px;border-radius:12px}
+.mois-tete small{margin-left:auto;font-size:13px;font-weight:600;color:var(--gris-txt);text-transform:none;letter-spacing:0}
+.mois-tete em,.mois-tete small{white-space:nowrap}
+@media (max-width:480px){.mois-tete{font-size:18px;gap:8px}.mois-tete em{font-size:9px;padding:3px 8px}.mois-tete small{font-size:12px}.mois-nav{top:64px}}
 .fil{font-size:13px;color:var(--gris-txt);padding:18px 0}
 .fil a:hover{color:#000;text-decoration:underline}
 .fiche-head{background:#000;color:#fff;position:relative;overflow:hidden}
@@ -862,7 +872,7 @@ function combler() {
   document.querySelectorAll('.grille').forEach(g => {
     g.querySelector('.combler')?.remove();
     const cartes = g.querySelectorAll(':scope > .carte').length;
-    if (!cartes) return;
+    if (!cartes || g.classList.contains('sans-combler')) return;
     const cols = getComputedStyle(g).gridTemplateColumns.split(' ').length;
     const reste = cartes % cols;
     if (!reste) return;
@@ -874,12 +884,21 @@ function combler() {
 }
 addEventListener('resize', () => { clearTimeout(combler._t); combler._t = setTimeout(combler, 150); });
 
-/* ---------- Liste simple (nouveautés / prochainement) ---------- */
+/* ---------- Liste simple (nouveautés / prochainement), rangée par mois de sortie ---------- */
 function pageListe(nom, list, sous) {
+  const g = {};
+  list.forEach(f => (g[f.sortie.slice(0, 7)] ||= []).push(f));
+  const mois = Object.keys(g);
+  const lib = m => MOIS[+m.slice(5) - 1].replace(/^./, c => c.toUpperCase()) + ' ' + m.slice(0, 4);
+  const ceMois = new Date().toISOString().slice(0, 7);
   return `<div class="wrap"><div class="fil"><a href="#/">Accueil</a> › ${nom}</div></div>
   <section class="bloc" style="padding-top:8px"><div class="wrap">
     <div class="titre-bloc"><h2>${nom}<span></span></h2><span style="color:var(--gris-txt)">${sous}</span></div>
-    <div class="grille">${list.map(carte).join('')}</div></div></section>`;
+    <nav class="mois-nav" aria-label="Aller au mois">${mois.map(m => `<a href="#m-${m}" onclick="event.preventDefault();document.getElementById('m-${m}').scrollIntoView({behavior:'smooth'})">${lib(m)} <b>${g[m].length}</b></a>`).join('')}</nav>
+    ${mois.map((m, k) => `<div class="mois-bloc" id="m-${m}">
+      <h3 class="mois-tete"><span>${lib(m)}</span>${m === ceMois ? '<em>Ce mois-ci</em>' : ''}<small>${g[m].length} titre${g[m].length > 1 ? 's' : ''}</small></h3>
+      <div class="grille">${g[m].map(carte).join('')}</div></div>`).join('')}
+  </div></section>`;
 }
 
 /* ---------- Fiche ---------- */
